@@ -1,15 +1,15 @@
 ---
 title: "Upholstery & Custom Bedding in Punta Gorda, FL"
-description: "Reupholstery, custom headboards and layered bedding for Punta Gorda and Port Charlotte homes. Keep the pieces worth keeping. Free initial consultation."
+description: "We give sofas and chairs new fabric. We make custom headboards and layered bedding. We serve Punta Gorda and Port Charlotte homes. The first consultation is free."
 name: "Upholstery & Bedding"
 heading: "Upholstery & Bedding in Punta Gorda & Southwest Florida"
-summary: "New upholstery for the pieces worth keeping, custom headboards and benches, and layered bedding that finally pulls a bedroom together."
+summary: "New upholstery for the pieces worth keeping. Custom headboards and benches. Plus layered bedding that at last pulls a bedroom together."
 order: 7
 faqs:
-  - question: "Is reupholstering worth it, or should I just buy new?"
-    answer: "It depends on the frame. If the piece is solidly built and the proportions work for the room, reupholstery usually buys more quality for the money than a comparable new piece."
+  - question: "Is new upholstery worth it or should I just buy new?"
+    answer: "It depends on the frame. Is the piece built well? Does its shape and size work for the room? Then new upholstery most often gets you more for your money. It beats a new piece like it."
   - question: "Do you make custom headboards?"
-    answer: "Yes. Headboards are built to your bed size, wall height, and fabric choice, so the scale is right for the room."
+    answer: "Yes. We build headboards to your bed size, wall height and fabric pick. So the size is right for the room."
 updatedAt: 2026-10-30
 ---
 
@@ -19,7 +19,7 @@ updatedAt: 2026-10-30
         <p class="breadcrumbs"><a href="/">Home</a> › <a href="/services">Services</a> › Upholstery &amp; Bedding</p>
         <p class="eyebrow">Design Details</p>
         <h1>Upholstery &amp; Bedding in Punta Gorda &amp; Southwest Florida</h1>
-        <p class="lede">New upholstery for the pieces worth keeping, custom headboards and benches, and layered bedding that finally pulls a bedroom together.</p>
+        <p class="lede">New upholstery for the pieces worth keeping. Custom headboards and benches. Plus layered bedding that at last pulls a bedroom together.</p>
         <div class="cta-pair">
           <a class="btn btn-primary" href="/contact#consultation">Request a Consultation</a>
           <a class="btn" href="tel:+19414771313">Call (941) 477-1313</a>
@@ -32,27 +32,27 @@ updatedAt: 2026-10-30
     <div class="container two-col">
       <div class="prose">
         <h2>Keep the Frame, Change the Room</h2>
-        <p>A well-made sofa or a set of dining chairs is often worth far more than what replaces it. If the frame and joinery are solid, new fabric and fresh cushions can make a piece look better than the day it arrived — and keep something you already like.</p>
+        <p>Take a well-made sofa or set of dining chairs. It is often worth far more than what would replace it. Is the frame solid? Are the joints solid? Then new fabric and fresh cushions can make it look better than when it came. And you keep a thing you already like.</p>
         <h2>What We Help With</h2>
         <ul class="check-list">
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"></path></svg><span>Reupholstery for sofas, chairs, ottomans, and dining seats</span></li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"></path></svg><span>Custom headboards, benches, and banquettes built to your dimensions</span></li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"></path></svg><span>Cushion refills, slipcovers, and repairs to worn seating</span></li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"></path></svg><span>Custom bedding — duvets, coverlets, shams, bed skirts, and accent pillows</span></li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"></path></svg><span>Performance fabrics for households with kids, pets, or a busy guest season</span></li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"></path></svg><span>Coordination with the upholstery workroom, pickup, and delivery</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"></path></svg><span>New upholstery for sofas, chairs, ottomans and dining seats</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"></path></svg><span>Custom headboards, benches and built-in seats made to your size</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"></path></svg><span>Cushion refills, slipcovers and fixes for worn seats</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"></path></svg><span>Custom bedding. Duvets, coverlets, shams, bed skirts and accent pillows.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"></path></svg><span>Tough fabrics for homes with kids, pets or a busy guest season</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"></path></svg><span>We work with the upholstery workroom and handle pickup and delivery</span></li>
         </ul>
         <h2>Bedding That Suits the Climate</h2>
-        <p>Florida bedrooms rarely need the heavy layers a northern house does. We build beds that look full and finished with breathable layers you can actually sleep under, and choose washable goods for guest rooms that turn over often.</p>
+        <p>Florida bedrooms rarely need the heavy layers a house up north does. We build beds that look full and finished. We use light layers that breathe. You can really sleep under them. For guest rooms that host a lot of guests, we pick things you can wash.</p>
         <h2>Frequently Asked Questions</h2>
         <div class="faq">
           <details>
-            <summary>Is reupholstering worth it, or should I just buy new?</summary>
-            <p>It depends on the frame. If the piece is solidly built and the proportions work for the room, reupholstery usually buys more quality for the money than a comparable new piece.</p>
+            <summary>Is new upholstery worth it or should I just buy new?</summary>
+            <p>It depends on the frame. Is the piece built well? Does its shape and size work for the room? Then new upholstery most often gets you more for your money. It beats a new piece like it.</p>
           </details>
           <details>
             <summary>Do you make custom headboards?</summary>
-            <p>Yes. Headboards are built to your bed size, wall height, and fabric choice, so the scale is right for the room.</p>
+            <p>Yes. We build headboards to your bed size, wall height and fabric pick. So the size is right for the room.</p>
           </details>
         </div>
       </div>
@@ -60,7 +60,7 @@ updatedAt: 2026-10-30
         <div class="img-frame frame-teal"><img src="/images/portfolio/bedroom-wallpaper-pendants.jpg" alt="Guest bedroom with an upholstered headboard and patterned bedding" loading="lazy"></div>
         <div class="card">
           <h3>Part of a Bigger Project?</h3>
-          <p style="color:var(--color-ink-70); margin-block:0.9rem 1.4rem; font-size:0.95rem;">Upholstery &amp; Bedding is usually one layer of a full room or whole-home design. The initial consultation is complimentary.</p>
+          <p style="color:var(--color-ink-70); margin-block:0.9rem 1.4rem; font-size:0.95rem;">This is often one part of a full room or whole-home design. The first consultation is free.</p>
           <div class="cta-pair" style="flex-direction:column; align-items:stretch;">
             <a class="btn btn-primary" href="tel:+19414771313">Call (941) 477-1313</a>
             <a class="btn" href="/contact#consultation">Request a Consultation</a>
@@ -85,7 +85,7 @@ updatedAt: 2026-10-30
       <div class="section-head center">
         <p class="eyebrow">Where We Work</p>
         <h2>Upholstery &amp; Bedding Across Southwest Florida</h2>
-        <p class="lede">Based in Charlotte Harbor, we work with homeowners throughout the Gulf Coast, including:</p>
+        <p class="lede">We work in towns like these.</p>
       </div>
       <div class="grid grid-4 link-grid">
         <a class="btn" href="/locations/sarasota">Sarasota</a>
@@ -95,7 +95,7 @@ updatedAt: 2026-10-30
         <a class="btn" href="/locations/port-charlotte">Port Charlotte</a>
         <a class="btn" href="/locations/punta-gorda">Punta Gorda</a>
         <a class="btn" href="/locations/boca-grande">Boca Grande</a>
-        <a class="btn btn-primary" href="/locations">View All Areas</a>
+        <a class="btn btn-primary" href="/locations">See All Areas</a>
       </div>
     </div>
   </section>
@@ -103,19 +103,19 @@ updatedAt: 2026-10-30
     <div class="container">
       <div class="prose" style="max-width:780px;margin-inline:auto;">
         <h2>Upholstery &amp; Bedding for Punta Gorda Homes</h2>
-        <p>Plenty of Punta Gorda and Port Charlotte homes have a sofa, a chair or a set of dining chairs that is too good, or too loved, to replace. New upholstery in the right fabric lets those pieces belong in a redesigned room. Bedrooms are the other half of this work: a custom headboard and layered bedding are often what finally make a primary suite or a guest room for visiting family feel finished.</p>
-        <p>We choose the fabric, coordinate the work, and make sure the finished piece fits the rest of the design.</p>
+        <p>Lots of homes in Punta Gorda and Port Charlotte have pieces to save. It may be a sofa, a chair or dining chairs. They are too good to replace. Or they are too loved. New upholstery in the right fabric lets those pieces fit a redone room. Bedrooms are the other half of this work. A custom headboard and layered bedding often make the room feel done at last. That goes for a main suite. It goes for a guest room for visiting family too.</p>
+        <p>We pick the fabric. We keep the work on track. We make sure the finished piece fits the rest of the design.</p>
         <h3>Upholstery and bedding services</h3>
         <ul>
-          <li>Reupholstery of sofas, chairs and dining seats</li>
+          <li>New upholstery for sofas, chairs and dining seats</li>
           <li>Custom headboards</li>
           <li>Benches and ottomans</li>
           <li>Layered bedding, coverlets and shams</li>
-          <li>Decorative pillows</li>
-          <li><a href="/services/custom-fabrics">Fabric selection</a> from to-the-trade lines</li>
+          <li>Accent pillows</li>
+          <li><a href="/services/custom-fabrics">Fabric picks</a> from to-the-trade lines</li>
         </ul>
         <h3>Where we work</h3>
-        <p>We take on upholstery and bedding for homes in <a href="/locations/punta-gorda">Punta Gorda</a>, <a href="/locations/port-charlotte">Port Charlotte</a>, Charlotte Harbor and <a href="/locations/north-port">North Port</a>, and across Charlotte, Sarasota and Lee Counties.</p>
+        <p>We take on upholstery and bedding for homes in <a href="/locations/punta-gorda">Punta Gorda</a>, <a href="/locations/port-charlotte">Port Charlotte</a>, Charlotte Harbor and <a href="/locations/north-port">North Port</a>. We work across Charlotte, Sarasota and Lee Counties too.</p>
       </div>
     </div>
   </section>
@@ -124,7 +124,7 @@ updatedAt: 2026-10-30
       <div class="section-head center">
         <p class="eyebrow">Let's Talk About Your Space</p>
         <h2>Ready to Start Your Project?</h2>
-        <p class="lede">Call the studio, or send a quick note and we'll get back to you — either way, the first consultation is free.</p>
+        <p class="lede">Call the studio. Or send a quick note and we'll get back to you. Either way, the first consultation is free.</p>
       </div>
       <div class="cta-pair">
         <a class="btn btn-brass btn-lg" href="tel:+19414771313">

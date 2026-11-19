@@ -1,17 +1,17 @@
 ---
 title: "Indoor & Outdoor Furniture Selection in Punta Gorda, FL"
-description: "Furniture selection for Punta Gorda and SWFL homes, indoor rooms and lanai alike: scaled to your space, then ordered, received, delivered and placed."
+description: "Furniture picks for Punta Gorda and SWFL homes, inside and on the lanai. Sized to your space. We order it, get it, bring it and set it in place."
 name: "Indoor & Outdoor Furniture"
 heading: "Indoor & Outdoor Furniture for Punta Gorda Homes"
-summary: "Sofas, dining sets, beds, and lanai furniture chosen to fit your rooms, your household, and the way you actually live — then ordered, delivered, and placed."
+summary: "Sofas, dining sets, beds and lanai furniture. We pick them to fit your rooms and the way you really live. Then we order them, bring them and set them in place."
 order: 8
 faqs:
   - question: "Can you work with furniture I already own?"
-    answer: "Absolutely. We often keep favorite pieces and design around them, recommending new pieces only where they'll make a real difference."
+    answer: "Yes, for sure. We often keep your favorite pieces and design around them. We only suggest new pieces where they'll make a real change."
   - question: "Do you handle delivery?"
-    answer: "Yes. We coordinate ordering, receiving, and delivery, and place everything in the room so it's ready to live in."
+    answer: "Yes. We handle the ordering, receiving and delivery. Then we place it all in the room. So it's ready to live in."
   - question: "Is outdoor furniture really different?"
-    answer: "Yes - frames, hardware, and fabrics all have to tolerate salt air and moisture. Indoor pieces moved to a lanai tend to fail quickly here."
+    answer: "Yes. Frames, hardware and fabrics all have to stand up to salt air and damp. Indoor pieces moved to a lanai tend to break down fast here."
 updatedAt: 2026-10-30
 ---
 
@@ -21,7 +21,7 @@ updatedAt: 2026-10-30
         <p class="breadcrumbs"><a href="/">Home</a> › <a href="/services">Services</a> › Indoor &amp; Outdoor Furniture</p>
         <p class="eyebrow">Design Details</p>
         <h1>Indoor &amp; Outdoor Furniture for Punta Gorda Homes</h1>
-        <p class="lede">Sofas, dining sets, beds, and lanai furniture chosen to fit your rooms, your household, and the way you actually live — then ordered, delivered, and placed.</p>
+        <p class="lede">Sofas, dining sets, beds and lanai furniture. We pick them to fit your rooms and the way you really live. Then we order them, bring them and set them in place.</p>
         <div class="cta-pair">
           <a class="btn btn-primary" href="/contact#consultation">Request a Consultation</a>
           <a class="btn" href="tel:+19414771313">Call (941) 477-1313</a>
@@ -34,33 +34,33 @@ updatedAt: 2026-10-30
     <div class="container two-col">
       <div class="prose">
         <h2>The Right Scale, the Right Comfort</h2>
-        <p>The most common furniture mistake isn't style — it's scale. A sofa that looked right in the showroom swallows the room at home, or a dining table leaves no space to walk around it. We plan every piece against real measurements and traffic flow before anything is ordered.</p>
+        <p>The most common furniture mistake isn't style. It's size. A sofa can look right in the showroom. Then it swallows the room at home. Or a dining table leaves no space to walk around it. We plan each piece with real sizes and the way people walk through. We do it before a thing is ordered.</p>
         <h2>What We Help With</h2>
         <ul class="check-list">
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"></path></svg><span>Furniture layouts drawn to scale for each room</span></li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"></path></svg><span>Sofa, sectional, and seating selection for comfort, depth, and durability</span></li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"></path></svg><span>Dining, bedroom, and occasional furniture chosen to work together</span></li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"></path></svg><span>Outdoor and lanai furniture built for sun, salt air, and afternoon rain</span></li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"></path></svg><span>Performance fabrics and finishes for families, pets, and coastal living</span></li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"></path></svg><span>Ordering, tracking, receiving, delivery, and placement on install day</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"></path></svg><span>Sofas, sectionals and seats picked for comfort, depth and long wear</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"></path></svg><span>Dining, bedroom and extra pieces picked to work together</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"></path></svg><span>Outdoor and lanai furniture built for sun, salt air and afternoon rain</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"></path></svg><span>Tough fabrics and finishes for kids, pets and beach life</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"></path></svg><span>Ordering, tracking, receiving, delivery and placement on install day</span></li>
         </ul>
         <h2>Furniture That Lives Outside</h2>
-        <p>A Florida lanai is a room, and it deserves the same planning as the living room — but not the same materials. Powder-coated aluminum, teak, and all-weather woven frames hold up where other pieces rust or split, and solution-dyed cushions keep their color through a long season of sun.</p>
+        <p>A Florida lanai is a room. It needs the same care as the living room. But it needs other materials. Powder-coated aluminum, teak and all-weather woven frames hold up. Other pieces rust or split. Solution-dyed cushions keep their color through a long season of sun.</p>
         <h2>Sourcing Through the Trade</h2>
-        <p>Much of the best-made furniture is only available through designers. We visit showrooms and markets regularly, compare quality and lead times, and bring you a short list of options that fit your budget — so you're choosing between good answers, not wading through hundreds of catalogs.</p>
+        <p>Much of the best-made furniture is only sold through designers. We visit showrooms and markets often. We compare how well things are made and how long they take to arrive. Then we bring you a short list that fits your budget. So you pick from good answers. You don't wade through hundreds of catalogs.</p>
         <h2>Frequently Asked Questions</h2>
         <div class="faq">
           <details>
             <summary>Can you work with furniture I already own?</summary>
-            <p>Absolutely. We often keep favorite pieces and design around them, recommending new pieces only where they'll make a real difference.</p>
+            <p>Yes, for sure. We often keep your favorite pieces and design around them. We only suggest new pieces where they'll make a real change.</p>
           </details>
           <details>
             <summary>Do you handle delivery?</summary>
-            <p>Yes. We coordinate ordering, receiving, and delivery, and place everything in the room so it's ready to live in.</p>
+            <p>Yes. We handle the ordering, receiving and delivery. Then we place it all in the room. So it's ready to live in.</p>
           </details>
           <details>
             <summary>Is outdoor furniture really different?</summary>
-            <p>Yes — frames, hardware, and fabrics all have to tolerate salt air and moisture. Indoor pieces moved to a lanai tend to fail quickly here.</p>
+            <p>Yes. Frames, hardware and fabrics all have to stand up to salt air and damp. Indoor pieces moved to a lanai tend to break down fast here.</p>
           </details>
         </div>
       </div>
@@ -68,7 +68,7 @@ updatedAt: 2026-10-30
         <div class="img-frame frame-teal"><img src="/images/portfolio/outdoor-lanai-kitchen.jpg" alt="Covered lanai with a dining table, bar seating, and outdoor kitchen" loading="lazy"></div>
         <div class="card">
           <h3>Part of a Bigger Project?</h3>
-          <p style="color:var(--color-ink-70); margin-block:0.9rem 1.4rem; font-size:0.95rem;">Indoor &amp; Outdoor Furniture is usually one layer of a full room or whole-home design. The initial consultation is complimentary.</p>
+          <p style="color:var(--color-ink-70); margin-block:0.9rem 1.4rem; font-size:0.95rem;">This is often one part of a full room or whole-home design. The first consultation is free.</p>
           <div class="cta-pair" style="flex-direction:column; align-items:stretch;">
             <a class="btn btn-primary" href="tel:+19414771313">Call (941) 477-1313</a>
             <a class="btn" href="/contact#consultation">Request a Consultation</a>
@@ -93,7 +93,7 @@ updatedAt: 2026-10-30
       <div class="section-head center">
         <p class="eyebrow">Where We Work</p>
         <h2>Indoor &amp; Outdoor Furniture Across Southwest Florida</h2>
-        <p class="lede">Based in Charlotte Harbor, we work with homeowners throughout the Gulf Coast, including:</p>
+        <p class="lede">We work in towns like these.</p>
       </div>
       <div class="grid grid-4 link-grid">
         <a class="btn" href="/locations/sarasota">Sarasota</a>
@@ -103,7 +103,7 @@ updatedAt: 2026-10-30
         <a class="btn" href="/locations/port-charlotte">Port Charlotte</a>
         <a class="btn" href="/locations/punta-gorda">Punta Gorda</a>
         <a class="btn" href="/locations/boca-grande">Boca Grande</a>
-        <a class="btn btn-primary" href="/locations">View All Areas</a>
+        <a class="btn btn-primary" href="/locations">See All Areas</a>
       </div>
     </div>
   </section>
@@ -111,8 +111,8 @@ updatedAt: 2026-10-30
     <div class="container">
       <div class="prose" style="max-width:780px;margin-inline:auto;">
         <h2>Furniture for Punta Gorda &amp; Port Charlotte Homes</h2>
-        <p>Great rooms with tall ceilings swallow furniture that looked big in the store, and lanai furniture has to stand up to sun, salt air and the occasional storm. We scale each piece to your room and choose materials for where it will live, indoors or out.</p>
-        <p>We have access to to-the-trade furniture lines sold only through designers, and we handle the ordering, receiving, delivery and placement. For seasonal owners that means a home can be furnished before you arrive; see our guide to <a href="/blog/furnish-florida-condo-before-season">furnishing a Florida condo before season</a>.</p>
+        <p>Great rooms with tall ceilings swallow furniture that looked big in the store. Lanai furniture has to stand up to sun, salt air and the odd storm. We size each piece to your room. We pick materials for where it will live, inside or out.</p>
+        <p>We can get to-the-trade furniture lines. Those are sold only through designers. We handle the ordering, receiving, delivery and placement. Do you live here only part of the year? Then your home can be furnished before you arrive. See our guide to <a href="/blog/furnish-florida-condo-before-season">furnishing a Florida condo before season</a>.</p>
         <h3>Furniture services</h3>
         <ul>
           <li>Living room and great room furniture</li>
@@ -123,7 +123,7 @@ updatedAt: 2026-10-30
           <li>Ordering, receiving, delivery and placement</li>
         </ul>
         <h3>Where we deliver and place furniture</h3>
-        <p>We furnish homes in <a href="/locations/punta-gorda">Punta Gorda</a>, <a href="/locations/port-charlotte">Port Charlotte</a>, Charlotte Harbor, <a href="/locations/north-port">North Port</a>, <a href="/locations/englewood">Englewood</a>, <a href="/locations/boca-grande">Boca Grande</a>, <a href="/locations/venice">Venice and Nokomis</a> and <a href="/locations/sarasota">Sarasota</a>.</p>
+        <p>We furnish homes in <a href="/locations/punta-gorda">Punta Gorda</a>, <a href="/locations/port-charlotte">Port Charlotte</a>, Charlotte Harbor and <a href="/locations/north-port">North Port</a>. We also furnish homes in <a href="/locations/englewood">Englewood</a>, <a href="/locations/boca-grande">Boca Grande</a>, <a href="/locations/venice">Venice and Nokomis</a> and <a href="/locations/sarasota">Sarasota</a>.</p>
       </div>
     </div>
   </section>
@@ -132,7 +132,7 @@ updatedAt: 2026-10-30
       <div class="section-head center">
         <p class="eyebrow">Let's Talk About Your Space</p>
         <h2>Ready to Start Your Project?</h2>
-        <p class="lede">Call the studio, or send a quick note and we'll get back to you — either way, the first consultation is free.</p>
+        <p class="lede">Call the studio. Or send a quick note and we'll get back to you. Either way, the first consultation is free.</p>
       </div>
       <div class="cta-pair">
         <a class="btn btn-brass btn-lg" href="tel:+19414771313">

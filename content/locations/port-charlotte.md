@@ -68,7 +68,7 @@ updatedAt: 2026-10-30
         <a class="btn" style="justify-content:center;" href="/locations/punta-gorda">Punta Gorda</a>
         <a class="btn" style="justify-content:center;" href="/locations/englewood">Englewood</a>
         <a class="btn" style="justify-content:center;" href="/locations/boca-grande">Boca Grande</a>
-        <a class="btn btn-secondary" style="justify-content:center;" href="/locations">View All Areas</a>
+        <a class="btn btn-secondary" style="justify-content:center;" href="/locations">See All Areas</a>
       </div>
     </div>
   </section>
@@ -119,7 +119,7 @@ updatedAt: 2026-10-30
       <div class="section-head center">
         <p class="eyebrow">Let's Talk About Your Port Charlotte Home</p>
         <h2>Ready to Get Started?</h2>
-        <p class="lede">Call the studio, or send a quick note and we'll get back to you — either way, the first consultation is free.</p>
+        <p class="lede">Call the studio. Or send a quick note and we'll get back to you. Either way, the first consultation is free.</p>
       </div>
       <div class="cta-pair">
         <a class="btn btn-primary" href="tel:+19414771313">

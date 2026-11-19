@@ -1,15 +1,15 @@
 ---
 title: "Area Rugs & Floor Coverings in Punta Gorda, FL"
-description: "Area rug selection for Punta Gorda and SWFL homes: sizing, custom cuts, natural fibers and performance weaves that handle sand, sun and traffic."
+description: "Area rug picks for Punta Gorda and SWFL homes. Sizing, custom cuts, natural fibers and tough weaves. They handle sand, sun and foot traffic."
 name: "Rugs & Floor Coverings"
 heading: "Area Rugs & Floor Coverings in Punta Gorda"
-summary: "Area rugs sized and layered for each room — wool, natural fibers, and performance weaves that stand up to sand, sun, and bare feet."
+summary: "Area rugs sized and layered for each room. Wool, natural fibers and tough weaves. They stand up to sand, sun and bare feet."
 order: 12
 faqs:
   - question: "What size rug should I get for my living room?"
-    answer: "In most living rooms, the rug should be large enough that at least the front legs of every seating piece rest on it. We measure the room and furniture plan to get it right."
+    answer: "In most living rooms, the rug should be big enough for each seat's front legs. At least those legs should rest on it. We measure the room and the furniture plan to get it right."
   - question: "Can you get a rug in a custom size?"
-    answer: "Yes. Many lines can be cut and bound to a specific size, which is often the answer for long halls and odd-shaped rooms."
+    answer: "Yes. Many lines can be cut and bound to the size you need. That is often the answer for long halls and odd-shaped rooms."
 updatedAt: 2026-10-30
 ---
 
@@ -19,7 +19,7 @@ updatedAt: 2026-10-30
         <p class="breadcrumbs"><a href="/">Home</a> › <a href="/services">Services</a> › Rugs &amp; Floor Coverings</p>
         <p class="eyebrow">Design Details</p>
         <h1>Area Rugs &amp; Floor Coverings in Punta Gorda</h1>
-        <p class="lede">Area rugs sized and layered for each room — wool, natural fibers, and performance weaves that stand up to sand, sun, and bare feet.</p>
+        <p class="lede">Area rugs sized and layered for each room. Wool, natural fibers and tough weaves. They stand up to sand, sun and bare feet.</p>
         <div class="cta-pair">
           <a class="btn btn-primary" href="/contact#consultation">Request a Consultation</a>
           <a class="btn" href="tel:+19414771313">Call (941) 477-1313</a>
@@ -32,27 +32,27 @@ updatedAt: 2026-10-30
     <div class="container two-col">
       <div class="prose">
         <h2>The Rug Sets the Room</h2>
-        <p>In a house full of tile and hard flooring, the rug is what makes a seating group read as a room. Get the size right and everything else falls into place; get it wrong and even beautiful furniture looks like it's floating.</p>
+        <p>Many houses here are full of tile and hard floors. In them, the rug is what makes a group of seats feel like a room. Get the size right and the rest falls into place. Get it wrong and even great furniture looks like it's floating.</p>
         <h2>What We Help With</h2>
         <ul class="check-list">
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"></path></svg><span>Rug sizing and placement for each seating, dining, and bedroom area</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"></path></svg><span>Rug size and placement for each seating, dining and bedroom area</span></li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"></path></svg><span>Custom-cut and bound rugs when a standard size won't work</span></li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"></path></svg><span>Wool, natural fiber, and performance constructions matched to the room's traffic</span></li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"></path></svg><span>Runners for halls and stairs, and layered rugs over tile</span></li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"></path></svg><span>Pads that keep rugs flat, quiet, and in place</span></li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"></path></svg><span>Coordinating rug color and pattern with existing tile and wood flooring</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"></path></svg><span>Wool, natural fiber and tough weaves, matched to how busy the room is</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"></path></svg><span>Runners for halls and stairs. Layered rugs over tile.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"></path></svg><span>Pads that keep rugs flat, quiet and in place</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"></path></svg><span>Rug color and pattern that go with the tile and wood floors you have</span></li>
         </ul>
         <h2>Rugs for Coastal Living</h2>
-        <p>Sand, wet feet, and salt air are hard on floor coverings. Flat weaves and performance fibers clean up easily and dry fast, while looser, high-pile constructions are better saved for bedrooms and other low-traffic rooms.</p>
+        <p>Sand, wet feet and salt air are hard on floor coverings. Flat weaves and tough fibers clean up easily and dry fast. Looser, high-pile rugs are best saved for bedrooms. They suit other quiet rooms too.</p>
         <h2>Frequently Asked Questions</h2>
         <div class="faq">
           <details>
             <summary>What size rug should I get for my living room?</summary>
-            <p>In most living rooms, the rug should be large enough that at least the front legs of every seating piece rest on it. We measure the room and furniture plan to get it right.</p>
+            <p>In most living rooms, the rug should be big enough for each seat's front legs. At least those legs should rest on it. We measure the room and the furniture plan to get it right.</p>
           </details>
           <details>
             <summary>Can you get a rug in a custom size?</summary>
-            <p>Yes. Many lines can be cut and bound to a specific size, which is often the answer for long halls and odd-shaped rooms.</p>
+            <p>Yes. Many lines can be cut and bound to the size you need. That is often the answer for long halls and odd-shaped rooms.</p>
           </details>
         </div>
       </div>
@@ -60,7 +60,7 @@ updatedAt: 2026-10-30
         <div class="img-frame frame-teal"><img src="/images/portfolio/great-room-waterfront.jpg" alt="Great room with a large patterned area rug anchoring the seating" loading="lazy"></div>
         <div class="card">
           <h3>Part of a Bigger Project?</h3>
-          <p style="color:var(--color-ink-70); margin-block:0.9rem 1.4rem; font-size:0.95rem;">Rugs &amp; Floor Coverings is usually one layer of a full room or whole-home design. The initial consultation is complimentary.</p>
+          <p style="color:var(--color-ink-70); margin-block:0.9rem 1.4rem; font-size:0.95rem;">This is often one part of a full room or whole-home design. The first consultation is free.</p>
           <div class="cta-pair" style="flex-direction:column; align-items:stretch;">
             <a class="btn btn-primary" href="tel:+19414771313">Call (941) 477-1313</a>
             <a class="btn" href="/contact#consultation">Request a Consultation</a>
@@ -85,7 +85,7 @@ updatedAt: 2026-10-30
       <div class="section-head center">
         <p class="eyebrow">Where We Work</p>
         <h2>Rugs &amp; Floor Coverings Across Southwest Florida</h2>
-        <p class="lede">Based in Charlotte Harbor, we work with homeowners throughout the Gulf Coast, including:</p>
+        <p class="lede">We work in towns like these.</p>
       </div>
       <div class="grid grid-4 link-grid">
         <a class="btn" href="/locations/sarasota">Sarasota</a>
@@ -95,7 +95,7 @@ updatedAt: 2026-10-30
         <a class="btn" href="/locations/port-charlotte">Port Charlotte</a>
         <a class="btn" href="/locations/punta-gorda">Punta Gorda</a>
         <a class="btn" href="/locations/boca-grande">Boca Grande</a>
-        <a class="btn btn-primary" href="/locations">View All Areas</a>
+        <a class="btn btn-primary" href="/locations">See All Areas</a>
       </div>
     </div>
   </section>
@@ -103,8 +103,8 @@ updatedAt: 2026-10-30
     <div class="container">
       <div class="prose" style="max-width:780px;margin-inline:auto;">
         <h2>Area Rugs for Punta Gorda &amp; Port Charlotte Homes</h2>
-        <p>Tile and hard floors are everywhere around Charlotte Harbor, so rugs do a lot of work: they define the living, dining and reading areas in an open great room, soften sound, and make a space feel warm. They also have to cope with sand, sun and bare feet coming in from the pool.</p>
-        <p>We size each rug to the furniture plan, layer them where it helps, and choose between wool, natural fibers and performance weaves for the way the room is used.</p>
+        <p>Tile and hard floors are everywhere around Charlotte Harbor. So rugs do a lot of work. They mark off the living, dining and reading areas in an open great room. They soften sound. They make a space feel warm. They also have to cope with sand and sun. And bare feet come in from the pool.</p>
+        <p>We size each rug to the furniture plan. We layer them where it helps. We pick wool, natural fibers or tough weaves for the way the room is used.</p>
         <h3>Rug and floor covering services</h3>
         <ul>
           <li>Living room and great room rugs</li>
@@ -112,10 +112,10 @@ updatedAt: 2026-10-30
           <li>Bedroom rugs</li>
           <li>Custom-cut and bound rugs</li>
           <li>Natural fiber rugs such as jute and sisal</li>
-          <li>Performance and indoor-outdoor rugs</li>
+          <li>Tough rugs and indoor-outdoor rugs</li>
         </ul>
         <h3>Where we work</h3>
-        <p>We select rugs for homes in <a href="/locations/punta-gorda">Punta Gorda</a>, <a href="/locations/port-charlotte">Port Charlotte</a>, Charlotte Harbor, <a href="/locations/north-port">North Port</a>, <a href="/locations/boca-grande">Boca Grande</a>, <a href="/locations/englewood">Englewood</a>, <a href="/locations/venice">Venice and Nokomis</a> and <a href="/locations/sarasota">Sarasota</a>.</p>
+        <p>We pick rugs for homes in <a href="/locations/punta-gorda">Punta Gorda</a>, <a href="/locations/port-charlotte">Port Charlotte</a>, Charlotte Harbor and <a href="/locations/north-port">North Port</a>. We also pick them in <a href="/locations/boca-grande">Boca Grande</a>, <a href="/locations/englewood">Englewood</a>, <a href="/locations/venice">Venice and Nokomis</a> and <a href="/locations/sarasota">Sarasota</a>.</p>
       </div>
     </div>
   </section>
@@ -124,7 +124,7 @@ updatedAt: 2026-10-30
       <div class="section-head center">
         <p class="eyebrow">Let's Talk About Your Space</p>
         <h2>Ready to Start Your Project?</h2>
-        <p class="lede">Call the studio, or send a quick note and we'll get back to you — either way, the first consultation is free.</p>
+        <p class="lede">Call the studio. Or send a quick note and we'll get back to you. Either way, the first consultation is free.</p>
       </div>
       <div class="cta-pair">
         <a class="btn btn-brass btn-lg" href="tel:+19414771313">

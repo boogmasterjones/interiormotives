@@ -1,15 +1,15 @@
 ---
 title: "Wallpaper & Grasscloth Design in Punta Gorda & Port Charlotte"
-description: "Wallpaper and wallcovering design for Punta Gorda, Port Charlotte and SWFL homes: grasscloth, textured vinyl and pattern chosen for Florida humidity."
+description: "Wallpaper and wall design for Punta Gorda, Port Charlotte and SWFL homes. We use grasscloth, textured vinyl and bold prints. We pick ones that can take damp air."
 name: "Wall Designs: Paper & Textures"
 heading: "Wallpaper & Wall Textures in Punta Gorda & Port Charlotte"
-summary: "Grasscloth, textured vinyl, metallic papers, and bold pattern — chosen for the room, the light, and the Florida humidity, then coordinated through installation."
+summary: "Grasscloth, textured vinyl, metallic papers and bold pattern. We pick them for the room, the light and the damp Florida air. Then we see them through the install."
 order: 11
 faqs:
   - question: "Can wallpaper go in a bathroom in Florida?"
-    answer: "Yes, with the right material. We typically steer bathrooms toward vinyl or commercial-grade wallcoverings that tolerate moisture, and pair them with good ventilation."
+    answer: "Yes, with the right material. For baths, we most often pick vinyl or heavy-duty wall coverings. They can take the damp. We pair them with a good fan or vent."
   - question: "Do you install the wallpaper yourselves?"
-    answer: "We handle selection, ordering, and scheduling, and coordinate installation with experienced wallcovering installers so the seams and pattern match are done right."
+    answer: "We handle the picks, the ordering and the schedule. Skilled wallpaper installers put it up. We work with them so the seams and pattern match are done right."
 updatedAt: 2026-10-30
 ---
 
@@ -19,7 +19,7 @@ updatedAt: 2026-10-30
         <p class="breadcrumbs"><a href="/">Home</a> › <a href="/services">Services</a> › Wall Designs: Paper &amp; Textures</p>
         <p class="eyebrow">Design Details</p>
         <h1>Wallpaper &amp; Wall Textures in Punta Gorda &amp; Port Charlotte</h1>
-        <p class="lede">Grasscloth, textured vinyl, metallic papers, and bold pattern — chosen for the room, the light, and the Florida humidity, then coordinated through installation.</p>
+        <p class="lede">Grasscloth, textured vinyl, metallic papers and bold pattern. We pick them for the room, the light and the damp Florida air. Then we see them through the install.</p>
         <div class="cta-pair">
           <a class="btn btn-primary" href="/contact#consultation">Request a Consultation</a>
           <a class="btn" href="tel:+19414771313">Call (941) 477-1313</a>
@@ -31,28 +31,28 @@ updatedAt: 2026-10-30
   <section class="section band-white">
     <div class="container two-col">
       <div class="prose">
-        <h2>Why Wallcoverings Are Back</h2>
-        <p>Paint covers a wall; a wallcovering gives it texture, depth, and a point of view. A single grasscloth wall behind a bed or a patterned powder room can do more for a space than any piece of furniture — and today's materials are far more durable and easier to maintain than the papers many people remember.</p>
+        <h2>Why Wallpaper Is Back</h2>
+        <p>Paint covers a wall. Wallpaper gives it texture, depth and a point of view. One grasscloth wall behind a bed can do a lot. It can do more than any piece of furniture. So can a powder room in a bold pattern. And today's papers last far longer than the ones many people recall. They are much easier to keep clean too.</p>
         <h2>What We Help With</h2>
         <ul class="check-list">
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"></path></svg><span>Choosing between grasscloth, textured vinyl, silk, metallic, and printed papers for each room</span></li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"></path></svg><span>Scale and pattern decisions — what reads as calm versus busy in your specific space</span></li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"></path></svg><span>Material choices suited to Southwest Florida humidity, bathrooms, and sun exposure</span></li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"></path></svg><span>Accent walls, ceilings, niches, powder rooms, and full-room applications</span></li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"></path></svg><span>Sampling in the studio so you see the real texture before anything is ordered</span></li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"></path></svg><span>Quantities, ordering, and coordination with an experienced installer</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"></path></svg><span>Picking grasscloth, textured vinyl, silk, metallic or printed papers for each room</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"></path></svg><span>Size and pattern choices. What looks calm and what looks busy in your space.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"></path></svg><span>Materials that suit damp Southwest Florida air, baths and strong sun</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"></path></svg><span>Accent walls, ceilings, niches, powder rooms and full rooms</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"></path></svg><span>Samples in the studio, so you see the real texture before we order a thing</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"></path></svg><span>How much you need, ordering, and work with a skilled installer</span></li>
         </ul>
-        <h2>Wallcoverings in Florida Homes</h2>
-        <p>Coastal humidity and strong afternoon light change how some materials perform. Natural grasscloth brings beautiful texture but can fade in direct sun and isn't a fit for wet rooms; scrubbable vinyl and commercial-grade wallcoverings handle bathrooms and high-traffic halls. We match the material to the room, not just the look.</p>
+        <h2>Wallpaper in Florida Homes</h2>
+        <p>Damp coast air and strong afternoon light change how some materials hold up. Natural grasscloth brings great texture. But it can fade in direct sun. It isn't a fit for wet rooms. Vinyl you can scrub and heavy-duty wall coverings handle baths and busy halls. We match the material to the room, not just the look.</p>
         <h2>Frequently Asked Questions</h2>
         <div class="faq">
           <details>
             <summary>Can wallpaper go in a bathroom in Florida?</summary>
-            <p>Yes, with the right material. We typically steer bathrooms toward vinyl or commercial-grade wallcoverings that tolerate moisture, and pair them with good ventilation.</p>
+            <p>Yes, with the right material. For baths, we most often pick vinyl or heavy-duty wall coverings. They can take the damp. We pair them with a good fan or vent.</p>
           </details>
           <details>
             <summary>Do you install the wallpaper yourselves?</summary>
-            <p>We handle selection, ordering, and scheduling, and coordinate installation with experienced wallcovering installers so the seams and pattern match are done right.</p>
+            <p>We handle the picks, the ordering and the schedule. Skilled wallpaper installers put it up. We work with them so the seams and pattern match are done right.</p>
           </details>
         </div>
       </div>
@@ -60,7 +60,7 @@ updatedAt: 2026-10-30
         <div class="img-frame frame-teal"><img src="/images/portfolio/bedroom-wallpaper-pendants.jpg" alt="Bedroom with a botanical wallpaper accent wall and pleated pendants" loading="lazy"></div>
         <div class="card">
           <h3>Part of a Bigger Project?</h3>
-          <p style="color:var(--color-ink-70); margin-block:0.9rem 1.4rem; font-size:0.95rem;">Wall designs are usually one layer of a full room or whole-home design. The initial consultation is complimentary.</p>
+          <p style="color:var(--color-ink-70); margin-block:0.9rem 1.4rem; font-size:0.95rem;">This is often one part of a full room or whole-home design. The first consultation is free.</p>
           <div class="cta-pair" style="flex-direction:column; align-items:stretch;">
             <a class="btn btn-primary" href="tel:+19414771313">Call (941) 477-1313</a>
             <a class="btn" href="/contact#consultation">Request a Consultation</a>
@@ -85,7 +85,7 @@ updatedAt: 2026-10-30
       <div class="section-head center">
         <p class="eyebrow">Where We Work</p>
         <h2>Wallpaper &amp; Wallcoverings Across Southwest Florida</h2>
-        <p class="lede">Based in Charlotte Harbor, we work with homeowners throughout the Gulf Coast, including:</p>
+        <p class="lede">We work in towns like these.</p>
       </div>
       <div class="grid grid-4 link-grid">
         <a class="btn" href="/locations/sarasota">Sarasota</a>
@@ -95,7 +95,7 @@ updatedAt: 2026-10-30
         <a class="btn" href="/locations/punta-gorda">Punta Gorda</a>
         <a class="btn" href="/locations/englewood">Englewood</a>
         <a class="btn" href="/locations/boca-grande">Boca Grande</a>
-        <a class="btn btn-primary" href="/locations">View All Areas</a>
+        <a class="btn btn-primary" href="/locations">See All Areas</a>
       </div>
     </div>
   </section>
@@ -103,19 +103,19 @@ updatedAt: 2026-10-30
     <div class="container">
       <div class="prose" style="max-width:780px;margin-inline:auto;">
         <h2>Wallpaper &amp; Grasscloth in Punta Gorda &amp; Port Charlotte</h2>
-        <p>Our wallcovering work is for homes in Charlotte, Sarasota and Lee Counties, where we can sample in person, check the light in the room and coordinate an experienced installer. In Punta Gorda and Port Charlotte that often means a grasscloth wall behind the bed, a bold paper in the powder room, or a textured vinyl that can handle a humid bathroom.</p>
-        <p>Every wallcovering is chosen with the rest of the room: the color palette, the fabrics and the lighting. You see the real samples in our studio before anything is ordered.</p>
-        <h3>Wallcoverings we design with</h3>
+        <p>Our wallpaper work is for homes in Charlotte, Sarasota and Lee Counties. There we can bring samples in person. We can check the light in the room. We can line up a skilled installer. In Punta Gorda and Port Charlotte, that often means a grasscloth wall behind the bed. Or a bold paper in the powder room. Or a textured vinyl that can handle a damp bath.</p>
+        <p>We pick each wall covering with the rest of the room in mind. That means the colors, the fabrics and the lighting. You see the real samples in our studio. You see them before a thing is ordered.</p>
+        <h3>Wall coverings we design with</h3>
         <ul>
           <li>Grasscloth wallpaper</li>
-          <li>Silk and linen textured wallcoverings</li>
-          <li>Vinyl wallcoverings for baths and busy halls</li>
+          <li>Silk and linen textured wall coverings</li>
+          <li>Vinyl wall coverings for baths and busy halls</li>
           <li>Metallic and mica papers</li>
           <li>Patterned and botanical wallpapers</li>
           <li>Ceiling and niche papers</li>
         </ul>
         <h3>Where we work</h3>
-        <p>We design wallpaper and wall textures for homes in <a href="/locations/punta-gorda">Punta Gorda</a>, <a href="/locations/port-charlotte">Port Charlotte</a>, Charlotte Harbor, <a href="/locations/north-port">North Port</a>, <a href="/locations/englewood">Englewood</a>, <a href="/locations/boca-grande">Boca Grande</a>, <a href="/locations/venice">Venice and Nokomis</a> and <a href="/locations/sarasota">Sarasota</a>.</p>
+        <p>We design wallpaper and wall textures for homes in <a href="/locations/punta-gorda">Punta Gorda</a>, <a href="/locations/port-charlotte">Port Charlotte</a>, Charlotte Harbor and <a href="/locations/north-port">North Port</a>. We also do it in <a href="/locations/englewood">Englewood</a>, <a href="/locations/boca-grande">Boca Grande</a>, <a href="/locations/venice">Venice and Nokomis</a> and <a href="/locations/sarasota">Sarasota</a>.</p>
       </div>
     </div>
   </section>
@@ -124,7 +124,7 @@ updatedAt: 2026-10-30
       <div class="section-head center">
         <p class="eyebrow">Let's Talk About Your Space</p>
         <h2>Ready to Start Your Project?</h2>
-        <p class="lede">Call the studio, or send a quick note and we'll get back to you — either way, the first consultation is free.</p>
+        <p class="lede">Call the studio. Or send a quick note and we'll get back to you. Either way, the first consultation is free.</p>
       </div>
       <div class="cta-pair">
         <a class="btn btn-brass btn-lg" href="tel:+19414771313">
