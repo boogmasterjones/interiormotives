@@ -1,9 +1,9 @@
 ---
 title: "Interior Designer in Sarasota, FL | Interior Motives"
-description: "Interior design and renovation in Sarasota, FL, from downtown condos to Siesta Key homes. Owner-led studio, 20+ years and 500+ projects completed."
+description: "We design and remodel homes in Sarasota, FL. Downtown condos to Siesta Key homes. We are owner-led. We have 20+ years and 500+ jobs."
 name: "Sarasota, FL"
 heading: "Interior Designer in Sarasota, FL"
-summary: "From historic bungalows near downtown to condos overlooking Sarasota Bay, we design and renovate homes that fit the way Sarasota actually lives."
+summary: "We work on historic bungalows near downtown. We work on condos that look out on Sarasota Bay. We design and remodel homes that fit the way people here really live."
 order: 7
 city: "Sarasota"
 region: "FL"
@@ -16,7 +16,7 @@ updatedAt: 2026-10-30
       <p class="breadcrumbs"><a href="/">Home</a> › <a href="/locations">Service Area</a> › Sarasota</p>
       <p class="eyebrow">Service Area</p>
       <h1>Interior Designer in Sarasota, FL</h1>
-      <p class="lede">From historic bungalows near downtown to condos overlooking Sarasota Bay, we design and renovate homes that fit the way Sarasota actually lives.</p>
+      <p class="lede">We work on historic bungalows near downtown. We work on condos that look out on Sarasota Bay. We design and remodel homes that fit the way people here really live.</p>
       <div class="cta-pair">
         <a class="btn btn-primary" href="tel:+19414771313">Call (941) 477-1313</a>
         <a class="btn" href="/contact#consultation">Request a Consultation</a>
@@ -28,8 +28,8 @@ updatedAt: 2026-10-30
   <section class="section band-white">
     <div class="container">
       <h2>Designing for Sarasota Homes</h2>
-      <p class="lede" style="margin-bottom:1.25rem;">Sarasota's housing stock is unusually varied for a city its size — Mediterranean Revival and mid-century bungalows in neighborhoods near downtown and Southside, high-rise condos along the bayfront and St. Armands, and larger family homes further east. That range means a design that works for one Sarasota home rarely works unchanged for the next.</p>
-      <p class="lede">Whether you're refreshing a condo near St. Armands Circle or planning a full renovation further inland, we bring the same 20+ years of experience and 500+ completed projects to every Sarasota home we work on.</p>
+      <p class="lede" style="margin-bottom:1.25rem;">The homes in this city are more mixed than most for its size. There are Mediterranean Revival and mid-1900s bungalows near downtown and Southside. There are high-rise condos along the bayfront and St. Armands. There are bigger family homes farther east. With that range, a design for one home rarely works as is for the next.</p>
+      <p class="lede">You may be refreshing a condo near St. Armands Circle. You may be planning a full remodel farther inland. Either way, we bring the same 20+ years of know-how to each home. We bring 500+ finished projects too.</p>
     </div>
   </section>
   <section class="section band-sky">
@@ -44,7 +44,7 @@ updatedAt: 2026-10-30
         <a class="btn" style="justify-content:center;" href="/services/color-consultation">Color Consultation</a>
         <a class="btn" style="justify-content:center;" href="/services/kitchen-bath-design">Kitchen &amp; Bath Design</a>
         <a class="btn" style="justify-content:center;" href="/services/new-construction-design">New Construction Design</a>
-        <a class="btn btn-secondary" style="justify-content:center;" href="/services">View All Services</a>
+        <a class="btn btn-secondary" style="justify-content:center;" href="/services">See All Services</a>
       </div>
     </div>
   </section>
@@ -69,18 +69,18 @@ updatedAt: 2026-10-30
     <div class="container">
       <div class="prose" style="max-width:780px;margin-inline:auto;">
         <h2>Interior Designer Near You in Sarasota</h2>
-        <p>Sarasota homes cover a wide range, from downtown condos overlooking the bay to historic bungalows and Siesta Key beach houses, and the brief changes with each one. Condos usually need furniture scaled to the space and a palette that makes the most of the view; older homes need an update that keeps their character.</p>
-        <p>Our studio is in Charlotte Harbor, south along US 41, and we design and renovate homes across Sarasota County. We, Holly and Lori, lead every project, with more than 20 years designing Southwest Florida homes and 500+ projects completed, and the initial consultation is free, a $250 value.</p>
+        <p>Homes here cover a wide range. There are downtown condos that look out on the bay. There are historic bungalows and Siesta Key beach houses. The job changes with each one. Condos most often need furniture sized to the space. They need colors that make the most of the view. Older homes need an update that keeps their charm.</p>
+        <p>Our studio is in Charlotte Harbor, south along US 41. We design and remodel homes across Sarasota County. We, Holly and Lori, lead every project. We have more than 20 years designing Southwest Florida homes. We have done 500+ projects. The first consultation is free, a $250 value.</p>
         <h3>Design services in Sarasota</h3>
         <ul>
           <li><a href="/services/interior-design">Interior design</a> for condos and homes</li>
           <li><a href="/services/space-planning">Space planning</a></li>
-          <li><a href="/services/kitchen-bath-design">Kitchen and bath design and renovation</a></li>
+          <li><a href="/services/kitchen-bath-design">Kitchen and bath design and remodels</a></li>
           <li><a href="/services/wallcoverings">Wallpaper and wall textures</a></li>
           <li><a href="/services/furniture-selection">Furniture ordering, delivery and placement</a></li>
         </ul>
         <h3>Nearby areas</h3>
-        <p>South of Sarasota we also design homes in <a href="/locations/venice">Venice and Nokomis</a> and <a href="/locations/north-port">North Port</a>.</p>
+        <p>To the south, we also design homes in <a href="/locations/venice">Venice and Nokomis</a> and <a href="/locations/north-port">North Port</a>.</p>
       </div>
     </div>
   </section>

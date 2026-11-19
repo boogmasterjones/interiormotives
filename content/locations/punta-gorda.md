@@ -1,19 +1,19 @@
 ---
 title: "Interior Designer in Punta Gorda, FL | Interior Motives"
-description: "Interior design and renovation in Punta Gorda, FL, from our Charlotte Harbor studio: downtown, Punta Gorda Isles and Burnt Store homes. 20+ years, 500+ projects."
+description: "Interior design and remodels in Punta Gorda, FL, from our Charlotte Harbor studio. Downtown, Punta Gorda Isles and Burnt Store homes. 20+ years. 500+ jobs."
 name: "Punta Gorda, FL"
 heading: "Interior Designer in Punta Gorda, FL"
-summary: "Punta Gorda pairs a walkable historic downtown on Charlotte Harbor with newer waterfront neighborhoods — two very different design conversations, and we're comfortable having both."
+summary: "Our home city has a walkable, historic downtown on Charlotte Harbor. It also has newer homes on the water. Each needs its own kind of design. We are at home with both."
 order: 1
 city: "Punta Gorda"
 region: "FL"
 faqs:
   - question: "Do you design homes in Punta Gorda Isles and Burnt Store Isles?"
-    answer: "Yes. We design homes throughout Punta Gorda, including Punta Gorda Isles, Burnt Store Isles, the Burnt Store Road communities and the historic downtown, and our studio in Charlotte Harbor is only minutes away."
+    answer: "Yes. We design homes all over Punta Gorda. That takes in Punta Gorda Isles and Burnt Store Isles. It takes in the Burnt Store Road areas and the historic downtown. Our studio in Charlotte Harbor is only minutes away."
   - question: "Can you get a seasonal home ready before we arrive?"
-    answer: "Yes. We handle furniture ordering, receiving, delivery and placement, so a Punta Gorda home can be furnished and finished before you come down for the season."
+    answer: "Yes. We order the furniture. We receive it, bring it in and set it in place. So your home can be furnished and finished before you come down for the season."
   - question: "How do we get started?"
-    answer: "Call (941) 477-1313 or send the consultation form. The initial consultation is free, a $250 value, and it takes place in your home so we can see the light, the layout and the view."
+    answer: "Call (941) 477-1313 or send the consultation form. The first consultation is free, a $250 value. It takes place in your home. That way we can see the light, the layout and the view."
 updatedAt: 2026-10-30
 ---
 
@@ -23,7 +23,7 @@ updatedAt: 2026-10-30
       <p class="breadcrumbs"><a href="/">Home</a> › <a href="/locations">Service Area</a> › Punta Gorda</p>
       <p class="eyebrow">Service Area</p>
       <h1>Interior Designer in Punta Gorda, FL</h1>
-      <p class="lede">Punta Gorda pairs a walkable historic downtown on Charlotte Harbor with newer waterfront neighborhoods — two very different design conversations, and we're comfortable having both.</p>
+      <p class="lede">Our home city has a walkable, historic downtown on Charlotte Harbor. It also has newer homes on the water. Each needs its own kind of design. We are at home with both.</p>
       <div class="cta-pair">
         <a class="btn btn-primary" href="tel:+19414771313">Call (941) 477-1313</a>
         <a class="btn" href="/contact#consultation">Request a Consultation</a>
@@ -35,8 +35,8 @@ updatedAt: 2026-10-30
   <section class="section band-white">
     <div class="container">
       <h2>Designing for Punta Gorda Homes</h2>
-      <p class="lede" style="margin-bottom:1.25rem;">Historic homes near downtown Punta Gorda and Fishermen's Village often call for design that respects an older Florida character, while the newer harbor-front and canal communities further out call for a more contemporary coastal approach. Either way, the harbor is never far from the conversation.</p>
-      <p class="lede">Whether you're refreshing a historic downtown home or planning a renovation on the water, we bring 20+ years of experience and 500+ completed projects to every Punta Gorda job.</p>
+      <p class="lede" style="margin-bottom:1.25rem;">Some homes near downtown and Fishermen's Village are historic. They often call for design that honors old Florida style. The newer homes on the harbor and the canals sit farther out. They call for a more modern coastal look. Either way, the harbor is never far from the talk.</p>
+      <p class="lede">You may be refreshing a historic home downtown. You may be planning a remodel on the water. Either way, we bring 20+ years of know-how to the job. We bring 500+ finished projects too.</p>
     </div>
   </section>
   <section class="section band-sky">
@@ -51,7 +51,7 @@ updatedAt: 2026-10-30
         <a class="btn" style="justify-content:center;" href="/services/color-consultation">Color Consultation</a>
         <a class="btn" style="justify-content:center;" href="/services/kitchen-bath-design">Kitchen &amp; Bath Design</a>
         <a class="btn" style="justify-content:center;" href="/services/new-construction-design">New Construction Design</a>
-        <a class="btn btn-secondary" style="justify-content:center;" href="/services">View All Services</a>
+        <a class="btn btn-secondary" style="justify-content:center;" href="/services">See All Services</a>
       </div>
     </div>
   </section>
@@ -75,42 +75,42 @@ updatedAt: 2026-10-30
   <section class="section band-white">
     <div class="container">
       <div class="prose" style="max-width:780px;margin-inline:auto;">
-        <h2>Punta Gorda Neighborhoods We Design For</h2>
-        <p>Punta Gorda is a city of about 20,000 people where the Peace River meets Charlotte Harbor, and our studio sits just across the Peace River in Charlotte Harbor. Much of the downtown was rebuilt after Hurricane Charley in 2004, so homes near the Harborwalk and Fishermen's Village range from restored older Florida houses to newer builds, and each calls for a different design conversation.</p>
-        <p>Punta Gorda Isles and Burnt Store Isles are canal communities where nearly every home faces the water. Design there starts with the view: furniture that does not turn its back on the lanai, window treatments that cut afternoon glare without hiding the canal, and fabrics that stand up to sun and salt air. South along Burnt Store Road, newer communities bring new-build decisions, where we work alongside the builder from the first selections.</p>
-        <p>Many Punta Gorda owners are here for the season, so we often furnish and finish a home before its owners arrive, handling the ordering, receiving, delivery and placement.</p>
+        <h2>The Punta Gorda Areas We Design For</h2>
+        <p>This city of about 20,000 people sits where the Peace River meets Charlotte Harbor. Our studio sits just across the Peace River in Charlotte Harbor. Much of the downtown was rebuilt after Hurricane Charley in 2004. So homes near the Harborwalk and Fishermen's Village vary a lot. Some are restored old Florida houses. Some are newer builds. Each one calls for its own design plan.</p>
+        <p>Two areas are built on canals. In Punta Gorda Isles and Burnt Store Isles, nearly every home faces the water. Design there starts with the view. Furniture should not turn its back on the lanai. Window treatments should cut afternoon glare and still show the canal. Fabrics should stand up to sun and salt air. South along Burnt Store Road, newer areas bring new-build choices. There we work with the builder from the first picks.</p>
+        <p>Many owners here stay just for the season. So we often furnish and finish a home before its owners arrive. We order the furniture. We receive it, bring it in and set it in place.</p>
         <h2>A Punta Gorda Client in Their Own Words</h2>
         <blockquote><p>Lori Brunderman helped us design a beautiful home in Punta Gorda.  Our house had the WOW factor times ten.  She has incredible talent, listens to what you are looking for and makes it happen.  Our house was modern but still had that homey feel.  Everyone who came to visit was blown away!</p></blockquote>
         <p><strong>William B.</strong>, Google review, October 2026</p>
-        <h2>Punta Gorda Interior Design Questions</h2>
+        <h2>Questions About Interior Design in Punta Gorda</h2>
         <div class="faq">
           <details>
             <summary>Do you design homes in Punta Gorda Isles and Burnt Store Isles?</summary>
-            <p>Yes. We design homes throughout Punta Gorda, including Punta Gorda Isles, Burnt Store Isles, the Burnt Store Road communities and the historic downtown, and our studio in Charlotte Harbor is only minutes away.</p>
+            <p>Yes. We design homes all over Punta Gorda. That takes in Punta Gorda Isles and Burnt Store Isles. It takes in the Burnt Store Road areas and the historic downtown. Our studio in Charlotte Harbor is only minutes away.</p>
           </details>
           <details>
             <summary>Can you get a seasonal home ready before we arrive?</summary>
-            <p>Yes. We handle furniture ordering, receiving, delivery and placement, so a Punta Gorda home can be furnished and finished before you come down for the season.</p>
+            <p>Yes. We order the furniture. We receive it, bring it in and set it in place. So your home can be furnished and finished before you come down for the season.</p>
           </details>
           <details>
             <summary>How do we get started?</summary>
-            <p>Call (941) 477-1313 or send the consultation form. The initial consultation is free, a $250 value, and it takes place in your home so we can see the light, the layout and the view.</p>
+            <p>Call (941) 477-1313 or send the consultation form. The first consultation is free, a $250 value. It takes place in your home. That way we can see the light, the layout and the view.</p>
           </details>
         </div>
         <h2>Interior Designer Near You in Punta Gorda</h2>
-        <p>If you are looking for an interior designer in Punta Gorda, we are about as local as it gets. We, Holly and Lori, lead every project ourselves, with more than 20 years designing Southwest Florida homes and 500+ projects completed. One team handles both design and renovation, so a project can go from a furniture layout to a kitchen remodel without changing hands.</p>
-        <p>Every project starts with an in-home consultation, and the initial consultation is free, a $250 value. You will see your selections as real samples laid out in our studio, and we can draw on to-the-trade fabric and furniture lines sold only through designers.</p>
+        <p>Looking for an interior designer in Punta Gorda? We are about as local as it gets. We, Holly and Lori, lead every project ourselves. We have more than 20 years designing Southwest Florida homes. We have done 500+ projects. One team does both design and remodel. So a project can go from a furniture layout to a kitchen remodel. It never changes hands.</p>
+        <p>Every project starts with a consultation in your home. The first consultation is free, a $250 value. You will see your picks as real samples, laid out in our studio. We can get to-the-trade fabric and furniture lines. Those are sold only through designers.</p>
         <h3>Design services in Punta Gorda</h3>
         <ul>
           <li><a href="/services/interior-design">Whole-home and single-room interior design</a></li>
-          <li><a href="/services/kitchen-bath-design">Kitchen and bath design and renovation</a></li>
+          <li><a href="/services/kitchen-bath-design">Kitchen and bath design and remodels</a></li>
           <li><a href="/services/new-construction-design">New construction design</a> for Burnt Store and beyond</li>
           <li><a href="/services/window-treatments">Window treatments</a> for canal-front glass</li>
           <li><a href="/services/furniture-selection">Indoor and lanai furniture</a></li>
           <li><a href="/services/color-consultation">Color consultation</a></li>
         </ul>
         <h3>Nearby areas</h3>
-        <p>Just across the river we also design homes in <a href="/locations/port-charlotte">Port Charlotte</a> and Charlotte Harbor, and down the coast in <a href="/locations/englewood">Englewood</a> and <a href="/locations/boca-grande">Boca Grande</a>.</p>
+        <p>Just across the river, we also design homes in <a href="/locations/port-charlotte">Port Charlotte</a> and Charlotte Harbor. Down the coast, we design homes in <a href="/locations/englewood">Englewood</a> and <a href="/locations/boca-grande">Boca Grande</a>.</p>
       </div>
     </div>
   </section>

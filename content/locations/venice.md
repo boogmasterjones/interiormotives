@@ -1,9 +1,9 @@
 ---
 title: "Interior Designer in Venice & Nokomis, FL | Interior Motives"
-description: "Interior design and renovation in Venice and Nokomis, FL, from historic Venice Island to Casey Key waterfront homes. 20+ years, 500+ projects completed."
+description: "Interior design and remodels in Venice and Nokomis, FL. Historic Venice Island homes. Casey Key homes on the water. 20+ years. 500+ jobs."
 name: "Venice & Nokomis, FL"
 heading: "Interior Designer in Venice & Nokomis, FL"
-summary: "Venice was master-planned in the 1920s with a distinct Northern Italian Renaissance character, and its historic homes still carry that character today — we design with it, not against it."
+summary: "This town was fully planned in the 1920s. It was built in the style of old northern Italy. Its historic homes still have that style today. We design with it, not against it."
 order: 6
 city: "Venice"
 region: "FL"
@@ -16,7 +16,7 @@ updatedAt: 2026-10-30
       <p class="breadcrumbs"><a href="/">Home</a> › <a href="/locations">Service Area</a> › Venice</p>
       <p class="eyebrow">Service Area</p>
       <h1>Interior Designer in Venice &amp; Nokomis, FL</h1>
-      <p class="lede">Venice was master-planned in the 1920s with a distinct Northern Italian Renaissance character, and its historic homes still carry that character today — we design with it, not against it.</p>
+      <p class="lede">This town was fully planned in the 1920s. It was built in the style of old northern Italy. Its historic homes still have that style today. We design with it, not against it.</p>
       <div class="cta-pair">
         <a class="btn btn-primary" href="tel:+19414771313">Call (941) 477-1313</a>
         <a class="btn" href="/contact#consultation">Request a Consultation</a>
@@ -28,8 +28,8 @@ updatedAt: 2026-10-30
   <section class="section band-white">
     <div class="container">
       <h2>Designing for Venice Homes</h2>
-      <p class="lede" style="margin-bottom:1.25rem;">Venice Island's historic homes sit close to Mediterranean and Northern Italian Renaissance architectural roots, while newer neighborhoods further from downtown lean toward more contemporary coastal styles. Interior work here often means honoring an existing architectural character rather than overriding it — especially in and around the historic district.</p>
-      <p class="lede">Whether you're updating a home near the historic downtown or planning a full renovation in a newer Venice neighborhood, we bring 20+ years of experience and 500+ completed projects to every job.</p>
+      <p class="lede" style="margin-bottom:1.25rem;">The historic homes on Venice Island stay close to their roots. Those roots are in the old styles of the Mediterranean and northern Italy. Newer areas farther from downtown lean toward a modern coastal look. Work inside these homes often means we honor the style that is there. We don't paint over it. That goes double in and near the historic district.</p>
+      <p class="lede">You may be updating a home near the historic downtown. You may be planning a full remodel in a newer part of town. Either way, we bring 20+ years of know-how to the job. We bring 500+ finished projects too.</p>
     </div>
   </section>
   <section class="section band-sky">
@@ -44,7 +44,7 @@ updatedAt: 2026-10-30
         <a class="btn" style="justify-content:center;" href="/services/color-consultation">Color Consultation</a>
         <a class="btn" style="justify-content:center;" href="/services/kitchen-bath-design">Kitchen &amp; Bath Design</a>
         <a class="btn" style="justify-content:center;" href="/services/new-construction-design">New Construction Design</a>
-        <a class="btn btn-secondary" style="justify-content:center;" href="/services">View All Services</a>
+        <a class="btn btn-secondary" style="justify-content:center;" href="/services">See All Services</a>
       </div>
     </div>
   </section>
@@ -68,23 +68,23 @@ updatedAt: 2026-10-30
   <section class="section band-white">
     <div class="container">
       <div class="prose" style="max-width:780px;margin-inline:auto;">
-        <h2>Venice Island, Newer Venice &amp; Nokomis</h2>
-        <p>Venice was planned in the 1920s by John Nolen, and Venice Island still carries that Mediterranean and Northern Italian character. Interior work on the island usually means designing with the architecture: plaster, arches and tile that deserve furnishings and colors that respect them. East of the island, newer neighborhoods lean contemporary coastal, with open plans and lanais that need a different approach.</p>
-        <p>Just north, Nokomis pairs quiet, established neighborhoods along Dona and Roberts Bays with some of the area's most striking waterfront homes out on Casey Key. Homes range from mid-century ranches ready for an update to newer builds with walls of glass facing the water, so the brief changes from house to house: opening up a closed floor plan in one, choosing finishes and furnishings that do not compete with the view in the next.</p>
+        <h2>The Island, Newer Venice &amp; Nokomis</h2>
+        <p>John Nolen planned this town in the 1920s. The island still has that style from the Mediterranean and northern Italy. Work on the island most often means we design with the building. It has plaster, arches and tile. They deserve furniture and colors that respect them. East of the island, newer areas lean modern and coastal. They have open plans and lanais. Those need a different approach.</p>
+        <p>Just to the north is Nokomis. It has quiet, settled areas along Dona and Roberts Bays. Out on Casey Key, it has some of the most striking homes on the water. Some homes are ranches from the mid-1900s, ready for an update. Others are newer builds with walls of glass facing the water. So the job changes from house to house. In one, we open up a closed floor plan. In the next, we pick finishes and furniture that don't fight the view.</p>
         <h2>An Interior Design Studio for Venice &amp; Nokomis Homes</h2>
-        <p>Our interior design studio is in Charlotte Harbor, south of Venice along US 41, and we design and renovate homes across Sarasota County. We, Holly and Lori, lead every project, with more than 20 years designing Southwest Florida homes and 500+ projects completed.</p>
-        <p>The initial consultation is free, a $250 value, and it takes place in your home. You see your selections as real samples laid out in our studio, and we handle furniture ordering, receiving, delivery and placement, which matters for the many Venice and Nokomis owners who are here for the season.</p>
+        <p>Our design studio is in Charlotte Harbor. It is south of Venice along US 41. We design and remodel homes across Sarasota County. We, Holly and Lori, lead every project. We have more than 20 years designing Southwest Florida homes. We have done 500+ projects.</p>
+        <p>The first consultation is free, a $250 value. It takes place in your home. You see your picks as real samples, laid out in our studio. We order the furniture. We receive it, bring it in and set it in place. That matters for the many owners here who stay just for the season.</p>
         <h3>Design services in Venice and Nokomis</h3>
         <ul>
           <li><a href="/services/interior-design">Interior design</a> for historic and newer homes</li>
-          <li><a href="/services/kitchen-bath-design">Kitchen and bath design and renovation</a></li>
+          <li><a href="/services/kitchen-bath-design">Kitchen and bath design and remodels</a></li>
           <li><a href="/services/color-consultation">Color consultation</a> for Florida light</li>
           <li><a href="/services/window-treatments">Window treatments</a> for waterfront glass</li>
           <li><a href="/services/furniture-selection">Indoor and lanai furniture</a></li>
           <li><a href="/services/art-accessories">Art and final styling</a></li>
         </ul>
         <h3>Nearby areas</h3>
-        <p>We also design homes north in <a href="/locations/sarasota">Sarasota</a> and south in <a href="/locations/englewood">Englewood</a> and <a href="/locations/north-port">North Port</a>.</p>
+        <p>To the north, we also design homes in <a href="/locations/sarasota">Sarasota</a>. To the south, we design homes in <a href="/locations/englewood">Englewood</a> and <a href="/locations/north-port">North Port</a>.</p>
       </div>
     </div>
   </section>

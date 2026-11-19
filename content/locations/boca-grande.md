@@ -1,9 +1,9 @@
 ---
 title: "Interior Designer in Boca Grande, FL | Interior Motives"
-description: "Interior design and renovation for Boca Grande and Gasparilla Island homes — classic island residences, seasonal homes, and beach cottages. Free consultation."
+description: "We design and remodel homes on Boca Grande. We do classic island homes, winter homes and beach cottages. Your first visit is free."
 name: "Boca Grande, FL"
 heading: "Interior Designer in Boca Grande, FL"
-summary: "Classic island homes deserve a light touch. We design and renovate Boca Grande residences that feel collected, relaxed, and right at home on Gasparilla Island."
+summary: "Classic island homes deserve a light touch. We design and remodel Boca Grande homes. They feel collected over time and relaxed. They feel right at home on Gasparilla Island."
 order: 5
 city: "Boca Grande"
 region: "FL"
@@ -16,7 +16,7 @@ updatedAt: 2026-10-30
       <p class="breadcrumbs"><a href="/">Home</a> › <a href="/locations">Service Area</a> › Boca Grande</p>
       <p class="eyebrow">Service Area</p>
       <h1>Interior Designer in Boca Grande, FL</h1>
-      <p class="lede">Classic island homes deserve a light touch. We design and renovate Boca Grande residences that feel collected, relaxed, and right at home on Gasparilla Island.</p>
+      <p class="lede">Classic island homes deserve a light touch. We design and remodel Boca Grande homes. They feel collected over time and relaxed. They feel right at home on Gasparilla Island.</p>
       <div class="cta-pair">
         <a class="btn btn-primary" href="tel:+19414771313">Call (941) 477-1313</a>
         <a class="btn" href="/contact#consultation">Request a Consultation</a>
@@ -28,8 +28,8 @@ updatedAt: 2026-10-30
   <section class="section band-white">
     <div class="container">
       <h2>Designing for Boca Grande Homes</h2>
-      <p class="lede" style="margin-bottom:1.25rem;">Boca Grande's village on Gasparilla Island has a character all its own — Old Florida cottages, stately Gulf-front homes, and shaded streets where golf carts are as common as cars. Much of the island's housing is seasonal or has been in the same family for years, so many projects here are about refreshing a well-loved home without losing what makes it special.</p>
-      <p class="lede">Island projects also take extra planning: deliveries and installers scheduled around the causeway and the season, and selections chosen to stand up to salt air and long stretches when the house sits closed up. We handle that coordination so you can arrive to a finished home that's ready to enjoy.</p>
+      <p class="lede" style="margin-bottom:1.25rem;">The village on Gasparilla Island has a style all its own. It has Old Florida cottages and grand homes on the Gulf. It has shady streets where golf carts are as common as cars. Many homes here are used just for the season. Many have been in the same family for years. So a lot of our work here is about refreshing a well-loved home. We keep what makes it special.</p>
+      <p class="lede">Island projects also take extra planning. We time deliveries and installers around the causeway and the season. We pick things that stand up to salt air. They also have to hold up when the house sits closed for months. We handle all of that. So you can arrive to a finished home that's ready to enjoy.</p>
     </div>
   </section>
   <section class="section band-sky">
@@ -44,7 +44,7 @@ updatedAt: 2026-10-30
         <a class="btn" style="justify-content:center;" href="/services/color-consultation">Color Consultation</a>
         <a class="btn" style="justify-content:center;" href="/services/kitchen-bath-design">Kitchen &amp; Bath Design</a>
         <a class="btn" style="justify-content:center;" href="/services/new-construction-design">New Construction Design</a>
-        <a class="btn btn-secondary" style="justify-content:center;" href="/services">View All Services</a>
+        <a class="btn btn-secondary" style="justify-content:center;" href="/services">See All Services</a>
       </div>
     </div>
   </section>
@@ -69,18 +69,18 @@ updatedAt: 2026-10-30
     <div class="container">
       <div class="prose" style="max-width:780px;margin-inline:auto;">
         <h2>Interior Designer Near You in Boca Grande</h2>
-        <p>Boca Grande homes on Gasparilla Island call for a light touch: rooms that feel collected and relaxed, fabrics and finishes that handle salt air, and furniture that looks right in a classic island house. Most are seasonal residences, so the practical side matters as much as the look, with deliveries planned around the causeway and the season, and the house ready when the owners arrive.</p>
-        <p>We handle furniture ordering, receiving, delivery and placement, and we, Holly and Lori, lead every project, with more than 20 years designing Southwest Florida homes and 500+ projects completed. The initial consultation is free, a $250 value.</p>
+        <p>Homes on Gasparilla Island call for a light touch. Rooms should feel collected and relaxed. Fabrics and finishes should handle salt air. Furniture should look right in a classic island house. Most homes here are used just for the season. So the practical side matters as much as the look. We plan deliveries around the causeway and the season. And the house is ready when the owners arrive.</p>
+        <p>We order the furniture. We receive it, bring it in and set it in place. We, Holly and Lori, lead every project. We have more than 20 years designing Southwest Florida homes. We have done 500+ projects. The first consultation is free, a $250 value.</p>
         <h3>Design services in Boca Grande</h3>
         <ul>
-          <li><a href="/services/interior-design">Interior design</a> for island and seasonal homes</li>
+          <li><a href="/services/interior-design">Interior design</a> for island homes and winter homes</li>
           <li><a href="/services/custom-fabrics">Custom fabrics</a> and <a href="/services/upholstery-bedding">bedding</a></li>
           <li><a href="/services/furniture-selection">Furniture ordering, delivery and placement</a></li>
           <li><a href="/services/art-accessories">Art and final styling</a></li>
           <li><a href="/services/window-treatments">Window treatments</a></li>
         </ul>
         <h3>Nearby areas</h3>
-        <p>On the mainland we also design homes in <a href="/locations/englewood">Englewood</a> and <a href="/locations/punta-gorda">Punta Gorda</a>.</p>
+        <p>On the mainland, we also design homes in <a href="/locations/englewood">Englewood</a> and <a href="/locations/punta-gorda">Punta Gorda</a>.</p>
       </div>
     </div>
   </section>

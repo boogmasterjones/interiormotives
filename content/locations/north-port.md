@@ -1,9 +1,9 @@
 ---
 title: "Interior Designer in North Port, FL | Interior Motives"
-description: "Interior design and renovation in North Port, FL, one of the fastest-growing cities in the region, full of newer homes. 20+ years and 500+ projects completed."
+description: "Interior design and remodels in North Port, FL. It is one of the fastest-growing cities near us. It is full of newer homes. 20+ years. 500+ jobs."
 name: "North Port, FL"
 heading: "Interior Designer in North Port, FL"
-summary: "North Port is one of Southwest Florida's fastest-growing cities, and its housing stock reflects that — mostly newer-construction homes where design decisions shape a blank canvas rather than update…"
+summary: "This is one of the fastest-growing cities in Southwest Florida. You can see it in the homes. Most are newer. Design here fills a blank canvas. It does not update an old one."
 order: 3
 city: "North Port"
 region: "FL"
@@ -16,7 +16,7 @@ updatedAt: 2026-10-30
       <p class="breadcrumbs"><a href="/">Home</a> › <a href="/locations">Service Area</a> › North Port</p>
       <p class="eyebrow">Service Area</p>
       <h1>Interior Designer in North Port, FL</h1>
-      <p class="lede">North Port is one of Southwest Florida's fastest-growing cities, and its housing stock reflects that — mostly newer-construction homes where design decisions shape a blank canvas rather than update an old one.</p>
+      <p class="lede">This is one of the fastest-growing cities in Southwest Florida. You can see it in the homes. Most are newer. Design here fills a blank canvas. It does not update an old one.</p>
       <div class="cta-pair">
         <a class="btn btn-primary" href="tel:+19414771313">Call (941) 477-1313</a>
         <a class="btn" href="/contact#consultation">Request a Consultation</a>
@@ -28,8 +28,8 @@ updatedAt: 2026-10-30
   <section class="section band-white">
     <div class="container">
       <h2>Designing for North Port Homes</h2>
-      <p class="lede" style="margin-bottom:1.25rem;">Because so much of North Port was built out in recent decades, homes here tend to share open floor plans and builder-grade finishes that are ready for a personal upgrade. That makes North Port a great fit for full-room design and color consultation work that adds character a production builder's palette doesn't offer.</p>
-      <p class="lede">Whether you're personalizing a newer North Port home or planning a larger renovation, we bring 20+ years of experience and 500+ completed projects to every job.</p>
+      <p class="lede" style="margin-bottom:1.25rem;">So much of this city was built in the last few decades. So homes here tend to share open floor plans. They have basic builder finishes. Those are ready for an upgrade that feels like you. That makes it a great fit for full-room design. It is a great fit for color help too. We add a style that a big builder's colors don't offer.</p>
+      <p class="lede">You may be making a newer home feel like yours. You may be planning a bigger remodel. Either way, we bring 20+ years of know-how to the job. We bring 500+ finished projects too.</p>
     </div>
   </section>
   <section class="section band-sky">
@@ -44,7 +44,7 @@ updatedAt: 2026-10-30
         <a class="btn" style="justify-content:center;" href="/services/color-consultation">Color Consultation</a>
         <a class="btn" style="justify-content:center;" href="/services/kitchen-bath-design">Kitchen &amp; Bath Design</a>
         <a class="btn" style="justify-content:center;" href="/services/new-construction-design">New Construction Design</a>
-        <a class="btn btn-secondary" style="justify-content:center;" href="/services">View All Services</a>
+        <a class="btn btn-secondary" style="justify-content:center;" href="/services">See All Services</a>
       </div>
     </div>
   </section>
@@ -69,8 +69,8 @@ updatedAt: 2026-10-30
     <div class="container">
       <div class="prose" style="max-width:780px;margin-inline:auto;">
         <h2>Interior Designer Near You in North Port</h2>
-        <p>Most North Port homes are newer construction, which makes the design work less about undoing old decisions and more about making a new house feel like yours: a color palette with some warmth, furniture scaled to open rooms, window treatments for big sliders, and, for homes still being built, selections made alongside the builder.</p>
-        <p>Our studio is in Charlotte Harbor, a short drive down US 41. We, Holly and Lori, lead every project, with more than 20 years designing Southwest Florida homes and 500+ projects completed, and the initial consultation is free, a $250 value.</p>
+        <p>Most homes here are newer. So the design work is less about undoing old choices. It is more about making a new house feel like yours. That means warm colors and furniture sized to open rooms. It means window treatments for big sliders. For homes still being built, it means picks made with the builder.</p>
+        <p>Our studio is in Charlotte Harbor, a short drive down US 41. We, Holly and Lori, lead every project. We have more than 20 years designing Southwest Florida homes. We have done 500+ projects. The first consultation is free, a $250 value.</p>
         <h3>Design services in North Port</h3>
         <ul>
           <li><a href="/services/new-construction-design">New construction design</a></li>
