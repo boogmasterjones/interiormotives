@@ -1,8 +1,8 @@
 ---
 title: "Interior Design Service Area: Charlotte, Sarasota & Lee County"
-description: "Interior design and renovation from our Charlotte Harbor studio for Punta Gorda, Port Charlotte, North Port, Englewood, Venice and more. 20+ years, 500+ projects."
+description: "Design and remodel help from our Charlotte Harbor studio. We serve Punta Gorda, Port Charlotte, North Port, Englewood, Venice and more. 20+ years. 500+ projects."
 heading: "Interior Design Across Charlotte, Sarasota & Lee Counties"
-subheading: "From our studio in Charlotte Harbor, Punta Gorda, we design and renovate homes from Boca Grande to Sarasota, with Punta Gorda and Port Charlotte right on our doorstep."
+subheading: "Our studio is in Charlotte Harbor, Punta Gorda. We design and remodel homes from Boca Grande to Sarasota. We have Punta Gorda and Port Charlotte right on our doorstep."
 path: "/locations"
 updatedAt: 2026-10-30
 ---
@@ -13,7 +13,7 @@ updatedAt: 2026-10-30
       <p class="breadcrumbs"><a href="/">Home</a> › Service Area</p>
       <p class="eyebrow">Service Area</p>
       <h1>Interior Design Across Charlotte, Sarasota &amp; Lee Counties</h1>
-      <p class="lede">From our studio in Charlotte Harbor, Punta Gorda, we design and renovate homes from Boca Grande to Sarasota, with Punta Gorda and Port Charlotte right on our doorstep.</p>
+      <p class="lede">Our studio is in Charlotte Harbor, Punta Gorda. We design and remodel homes from Boca Grande to Sarasota. We have Punta Gorda and Port Charlotte right on our doorstep.</p>
     </div>
       <div class="img-frame"><img src="/images/portfolio/outdoor-lanai-kitchen.jpg" alt="Outdoor lanai kitchen and dining with water views in Southwest Florida" loading="eager"></div>
     </div>
@@ -21,22 +21,22 @@ updatedAt: 2026-10-30
   <section class="section band-white">
     <div class="container">
       <div class="section-head center">
-        <p class="lede" style="margin-inline:auto;">We serve all of Charlotte, Sarasota and Lee Counties. These are the communities where most of our interior design work happens.</p>
+        <p class="lede" style="margin-inline:auto;">We serve all of Charlotte, Sarasota and Lee Counties. These are the towns where we do most of our design work.</p>
       </div>
       <div class="grid grid-3">
         <a class="card service-card" href="/locations/punta-gorda">
           <h3>Punta Gorda, FL</h3>
-          <p>Our home base: the historic harbor-front downtown, Punta Gorda Isles canal homes and Burnt Store.</p>
+          <p>Our home base. The old downtown on the harbor, Punta Gorda Isles canal homes and Burnt Store.</p>
           <span class="card-link">View Area →</span>
         </a>
         <a class="card service-card" href="/locations/port-charlotte">
           <h3>Port Charlotte, FL</h3>
-          <p>Canal-front ranch homes from a classic mid-century planned community, just across the Peace River.</p>
+          <p>Canal-front ranch homes in a classic planned town from the mid-1900s. It is just across the Peace River.</p>
           <span class="card-link">View Area →</span>
         </a>
         <a class="card service-card" href="/locations/north-port">
           <h3>North Port, FL</h3>
-          <p>One of the region's fastest-growing cities, full of newer-construction homes.</p>
+          <p>One of the fastest-growing cities near us. It is full of newer homes.</p>
           <span class="card-link">View Area →</span>
         </a>
         <a class="card service-card" href="/locations/englewood">
@@ -46,17 +46,17 @@ updatedAt: 2026-10-30
         </a>
         <a class="card service-card" href="/locations/boca-grande">
           <h3>Boca Grande, FL</h3>
-          <p>Classic island homes and seasonal residences on Gasparilla Island.</p>
+          <p>Classic island homes and winter homes on Gasparilla Island.</p>
           <span class="card-link">View Area →</span>
         </a>
         <a class="card service-card" href="/locations/venice">
           <h3>Venice &amp; Nokomis, FL</h3>
-          <p>Northern Italian Renaissance-planned streets, Venice Island homes and the Casey Key waterfront.</p>
+          <p>Streets planned in the style of old northern Italy. Plus Venice Island homes and the Casey Key waterfront.</p>
           <span class="card-link">View Area →</span>
         </a>
         <a class="card service-card" href="/locations/sarasota">
           <h3>Sarasota, FL</h3>
-          <p>Downtown condos, historic bungalows, and the Siesta Key arts &amp; beach lifestyle.</p>
+          <p>Downtown condos and old bungalows. Plus the Siesta Key arts and beach life.</p>
           <span class="card-link">View Area →</span>
         </a>
       </div>
@@ -66,8 +66,8 @@ updatedAt: 2026-10-30
     <div class="container">
       <div class="prose" style="max-width:780px;margin-inline:auto;">
         <h2>Where Our Interior Designers Work</h2>
-        <p>Our studio sits in Charlotte Harbor, on the north shore of the Peace River across from downtown Punta Gorda, so Punta Gorda, Port Charlotte and Charlotte Harbor homes are a short drive away. Every project starts with an in-home consultation, and your selections are presented as real samples laid out in our studio, not just mood boards.</p>
-        <p>We also take on interior design and renovation work in Cape Coral, Nokomis and the rest of Charlotte, Sarasota and Lee Counties. If your home is not on the list above, call us: the initial consultation is free, a $250 value, and it is the quickest way to find out whether we are the right fit.</p>
+        <p>Our studio sits in Charlotte Harbor. It is on the north shore of the Peace River, across from downtown Punta Gorda. So homes in Punta Gorda, Port Charlotte and Charlotte Harbor are a short drive away. Every project starts with a consultation in your home. We show your picks as real samples, laid out in our studio. You get more than mood boards.</p>
+        <p>We also take on design and remodel work in Cape Coral and Nokomis. We work in the rest of Charlotte, Sarasota and Lee Counties too. Is your home not on the list above? Call us. The first consultation is free, a $250 value. It is the quickest way to see if we are the right fit.</p>
       </div>
     </div>
   </section>
@@ -76,7 +76,7 @@ updatedAt: 2026-10-30
       <div class="section-head center">
         <p class="eyebrow">Let's Talk About Your Space</p>
         <h2>Don't See Your City?</h2>
-        <p class="lede">Give us a call — we may still be able to help, even if it's just outside our listed service area.</p>
+        <p class="lede">Give us a call. We may still be able to help. That goes even if you are just outside our area.</p>
       </div>
       <div class="cta-pair">
         <a class="btn btn-primary" href="tel:+19414771313">

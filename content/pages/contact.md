@@ -1,18 +1,18 @@
 ---
 title: "Contact Interior Motives Design, Punta Gorda Interior Designers"
-description: "Book a free initial consultation ($250 value) with Interior Motives Design, interior designers in Charlotte Harbor, Punta Gorda. Call (941) 477-1313."
+description: "Book a free first consultation with Interior Motives Design. It is a $250 value. We are designers in Charlotte Harbor, Punta Gorda. Call (941) 477-1313."
 heading: "Contact Our Punta Gorda Interior Design Studio"
-subheading: "Send the form, call, or email — the initial consultation is complimentary, a $250 value. We meet by appointment at your home or at the studio in Charlotte Harbor."
+subheading: "Send the form, call or email. The first consultation is free. It is a $250 value. We meet by appointment at your home or at our studio in Charlotte Harbor."
 path: "/contact"
 faqs:
   - question: "What happens after I send the form?"
-    answer: "We get in touch to talk through your project and set up your initial consultation, which is free (a $250 value). Every project starts with a consultation in your home."
+    answer: "We call you to talk through your project. We set up your first consultation. It is free, a $250 value. Every project starts with a consultation in your home."
   - question: "Can I visit the studio?"
-    answer: "Yes, by appointment. Our studio is in Charlotte Harbor, just across the Peace River from downtown Punta Gorda, and it is where we lay out your selections as real samples."
+    answer: "Yes, by appointment. Our studio is in Charlotte Harbor. It is just across the Peace River from downtown Punta Gorda. It is where we lay out your picks as real samples."
   - question: "Do you work outside Punta Gorda?"
-    answer: "Yes. We design and renovate homes across Charlotte, Sarasota and Lee Counties, including Port Charlotte, North Port, Englewood, Boca Grande, Venice, Nokomis, Sarasota and Cape Coral."
+    answer: "Yes. We design and remodel homes across Charlotte, Sarasota and Lee Counties. That takes in Port Charlotte, North Port, Englewood and Boca Grande. It also takes in Venice, Nokomis, Sarasota and Cape Coral."
   - question: "Is it a problem if my project is small?"
-    answer: "No. We take on everything from a single room to the whole house, and the consultation is the best way to decide the right scope together."
+    answer: "No. We take on one room or the whole house. The consultation is the best way to pick the right size of job with you."
 updatedAt: 2026-10-30
 ---
 
@@ -22,7 +22,7 @@ updatedAt: 2026-10-30
       <p class="breadcrumbs"><a href="/">Home</a> › Contact</p>
       <p class="eyebrow">Contact</p>
       <h1>Contact Our Punta Gorda Interior Design Studio</h1>
-      <p class="lede">Send the form, call, or email — the initial consultation is complimentary, a $250 value. We meet by appointment at your home or at the studio in Charlotte Harbor.</p>
+      <p class="lede">Send the form, call or email. The first consultation is free. It is a $250 value. We meet by appointment at your home or at our studio in Charlotte Harbor.</p>
       </div>
       <div class="img-frame"><img src="/images/team/holly-and-lori.jpg" alt="Holly and Lori reviewing wallcovering samples together in a design showroom" loading="eager"></div>
     </div>
@@ -118,7 +118,7 @@ updatedAt: 2026-10-30
         <div>
           <p class="eyebrow">Let's Chat</p>
           <h2>Let's Get in Touch</h2>
-          <p class="lede" style="margin-top:1rem;">Prefer to talk? We're happy to walk through your project over the phone — no obligation, no pressure.</p>
+          <p class="lede" style="margin-top:1rem;">Want to talk? We're happy to go over your project on the phone. You don't owe us a thing. No pressure.</p>
           <ul class="contact-list">
             <li>
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
@@ -134,7 +134,7 @@ updatedAt: 2026-10-30
             </li>
             <li>
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-              <span>4288 Pinnacle St, Punta Gorda, FL 33980<small>Our Charlotte Harbor studio · visits by appointment</small></span>
+              <span>4288 Pinnacle St, Punta Gorda, FL 33980<small>Our Charlotte Harbor studio. Visits by appointment.</small></span>
             </li>
           </ul>
         </div>
@@ -158,7 +158,7 @@ updatedAt: 2026-10-30
         <a class="btn" href="/locations/punta-gorda">Punta Gorda</a>
         <a class="btn" href="/locations/englewood">Englewood</a>
         <a class="btn" href="/locations/boca-grande">Boca Grande</a>
-        <a class="btn btn-primary" href="/locations">View All Areas</a>
+        <a class="btn btn-primary" href="/locations">See All Areas</a>
       </div>
     </div>
   </section>
@@ -166,25 +166,25 @@ updatedAt: 2026-10-30
     <div class="container">
       <div class="prose" style="max-width:780px;margin-inline:auto;">
         <h2>What Happens When You Get in Touch</h2>
-        <p>Send the form or call (941) 477-1313 and we will talk through your project and set up your initial consultation. It is free, a $250 value, and it takes place in your home, where we can see the light, the layout and how you live. From there we put together layouts, palettes and selections, and show you real samples laid out in our studio in Charlotte Harbor.</p>
-        <p>We work with homeowners in <a href="/locations/punta-gorda">Punta Gorda</a>, <a href="/locations/port-charlotte">Port Charlotte</a>, Charlotte Harbor, <a href="/locations/north-port">North Port</a> and across Charlotte, Sarasota and Lee Counties. Want to see the work first? Browse the <a href="/portfolio">portfolio</a> or <a href="/team">meet Holly, Lori and Margaret</a>.</p>
+        <p>Send the form or call (941) 477-1313. We will talk through your project. Then we set up your first consultation. It is free, a $250 value. It takes place in your home. There we can see the light, the layout and how you live. Then we put together layouts, colors and picks. We show you real samples, laid out in our studio in Charlotte Harbor.</p>
+        <p>We work with home owners in <a href="/locations/punta-gorda">Punta Gorda</a>, <a href="/locations/port-charlotte">Port Charlotte</a>, Charlotte Harbor and <a href="/locations/north-port">North Port</a>. We work across Charlotte, Sarasota and Lee Counties too. Want to see the work first? Look at <a href="/portfolio">our work</a> or <a href="/team">meet Holly, Lori and Margaret</a>.</p>
         <h2>Frequently Asked Questions</h2>
         <div class="faq">
           <details>
             <summary>What happens after I send the form?</summary>
-            <p>We get in touch to talk through your project and set up your initial consultation, which is free (a $250 value). Every project starts with a consultation in your home.</p>
+            <p>We call you to talk through your project. We set up your first consultation. It is free, a $250 value. Every project starts with a consultation in your home.</p>
           </details>
           <details>
             <summary>Can I visit the studio?</summary>
-            <p>Yes, by appointment. Our studio is in Charlotte Harbor, just across the Peace River from downtown Punta Gorda, and it is where we lay out your selections as real samples.</p>
+            <p>Yes, by appointment. Our studio is in Charlotte Harbor. It is just across the Peace River from downtown Punta Gorda. It is where we lay out your picks as real samples.</p>
           </details>
           <details>
             <summary>Do you work outside Punta Gorda?</summary>
-            <p>Yes. We design and renovate homes across Charlotte, Sarasota and Lee Counties, including Port Charlotte, North Port, Englewood, Boca Grande, Venice, Nokomis, Sarasota and Cape Coral.</p>
+            <p>Yes. We design and remodel homes across Charlotte, Sarasota and Lee Counties. That takes in Port Charlotte, North Port, Englewood and Boca Grande. It also takes in Venice, Nokomis, Sarasota and Cape Coral.</p>
           </details>
           <details>
             <summary>Is it a problem if my project is small?</summary>
-            <p>No. We take on everything from a single room to the whole house, and the consultation is the best way to decide the right scope together.</p>
+            <p>No. We take on one room or the whole house. The consultation is the best way to pick the right size of job with you.</p>
           </details>
         </div>
       </div>
@@ -195,7 +195,7 @@ updatedAt: 2026-10-30
       <div class="section-head center">
         <p class="eyebrow">Talk to a Designer</p>
         <h2>Prefer to Talk It Through?</h2>
-        <p class="lede">Call the studio directly — we're happy to answer questions before you book anything.</p>
+        <p class="lede">Call the studio. We're happy to answer questions before you book a thing.</p>
       </div>
       <div class="cta-pair">
         <a class="btn btn-brass btn-lg" href="tel:+19414771313">

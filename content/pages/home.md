@@ -1,8 +1,8 @@
 ---
 title: "Interior Motives Design | Interior Designer in Punta Gorda, FL"
-description: "Owner-led interior design and renovation studio in Charlotte Harbor, Punta Gorda, serving Port Charlotte and SWFL. 20+ years, 500+ projects. Free consultation."
+description: "Owner-led design and remodel studio in Charlotte Harbor, Punta Gorda. We have 20+ years and 500+ jobs. Your first visit is free. Call us."
 heading: "Punta Gorda Interior Design. Inspired by You."
-subheading: "An owner-led design studio in Charlotte Harbor, creating homes across Punta Gorda, Port Charlotte, Sarasota, and the Gulf Coast — from a single room to the whole house."
+subheading: "An owner-led design studio in Charlotte Harbor. We make homes look great across Punta Gorda, Port Charlotte, Sarasota and the Gulf Coast. One room or the whole house."
 path: "/"
 bodyClass: "home"
 updatedAt: 2026-11-07
@@ -13,7 +13,7 @@ updatedAt: 2026-11-07
       <div class="hero-copy">
         <img class="hero-logo-mark" src="/images/brand/logo-white.png" alt="Interior Motives Design" width="316" height="190">
         <h1>Punta Gorda Interior Design. <span class="h1-accent">Inspired by You.</span></h1>
-        <p class="lede">An owner-led design studio in Charlotte Harbor, creating homes across Punta Gorda, Port Charlotte, Sarasota, and the Gulf Coast — from a single room to the whole house.</p>
+        <p class="lede">An owner-led design studio in Charlotte Harbor. We make homes look great across Punta Gorda, Port Charlotte, Sarasota and the Gulf Coast. One room or the whole house.</p>
         <div class="cta-pair">
           <a class="btn btn-brass btn-lg" href="#consultation">Request a Free Consultation</a>
           <a class="btn btn-ghost btn-lg" href="tel:+19414771313">
@@ -22,11 +22,11 @@ updatedAt: 2026-11-07
           </a>
         </div>
         <ul class="hero-trust">
-          <li>Free Initial Consultation</li>
+          <li>Free First Consultation</li>
           <li>5-Star Rated on Google</li>
           <li>500+ Projects</li>
           <li>Owner-Led Studio</li>
-          <li>Design &amp; Renovation</li>
+          <li>Design &amp; Remodel</li>
         </ul>
       </div>
     </div>
@@ -84,8 +84,8 @@ updatedAt: 2026-11-07
         </li>
       </ul>
       <div class="section-cta">
-        <a class="btn btn-primary" href="/portfolio">View the Full Portfolio</a>
-        <a class="btn" href="/services">Explore Our Services</a>
+        <a class="btn btn-primary" href="/portfolio">See All Our Work</a>
+        <a class="btn" href="/services">See Our Services</a>
       </div>
     </div>
   </section>
@@ -180,7 +180,7 @@ updatedAt: 2026-11-07
         <div>
           <p class="eyebrow">Let's Chat</p>
           <h2>Let's Get in Touch</h2>
-          <p class="lede" style="margin-top:1rem;">Fill out the form or call us directly. Your initial consultation is complimentary — a $250 value — and it's the best way to find out whether we're the right fit for your home.</p>
+          <p class="lede" style="margin-top:1rem;">Fill out the form or call us. Your first consultation is free. It is a $250 value. It is the best way to see if we fit your home.</p>
           <ul class="contact-list">
             <li>
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
@@ -196,7 +196,7 @@ updatedAt: 2026-11-07
             </li>
             <li>
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-              <span>4288 Pinnacle St, Punta Gorda, FL 33980<small>Our Charlotte Harbor studio · serving Sarasota, Charlotte &amp; Lee Counties</small></span>
+              <span>4288 Pinnacle St, Punta Gorda, FL 33980<small>Our Charlotte Harbor studio. We serve Sarasota, Charlotte &amp; Lee Counties.</small></span>
             </li>
           </ul>
         </div>
@@ -248,10 +248,10 @@ updatedAt: 2026-11-07
     <div class="container">
       <div class="prose" style="max-width:780px;margin-inline:auto;">
         <h2>Interior Designers for Punta Gorda, Port Charlotte &amp; Charlotte Harbor</h2>
-        <p>We're Interior Motives Design, an owner-led interior design and renovation studio in Charlotte Harbor, on the north shore of the Peace River across from downtown Punta Gorda. We, Holly and Lori, have spent more than 20 years designing Southwest Florida homes, with 500+ projects completed, from a single room to the whole house. Because one team handles both design and renovation, the people who draw your plan are the same people who see it through to the final install.</p>
-        <p>Most of our work is close to home: <a href="/locations/punta-gorda">Punta Gorda</a> homes from the historic downtown to Punta Gorda Isles, canal-front houses across the river in <a href="/locations/port-charlotte">Port Charlotte</a>, and newer builds in <a href="/locations/north-port">North Port</a>. We also design homes in <a href="/locations/englewood">Englewood</a>, <a href="/locations/boca-grande">Boca Grande</a>, <a href="/locations/venice">Venice</a> and <a href="/locations/sarasota">Sarasota</a>.</p>
+        <p>We're Interior Motives Design. We are an owner-led design and remodel studio in Charlotte Harbor. We sit on the north shore of the Peace River. Downtown Punta Gorda is right across the water. We, Holly and Lori, have designed Southwest Florida homes for more than 20 years. We have done 500+ projects. Some are one room. Some are the whole house. One team does both the design and the remodel. So the people who draw your plan are the same people who see it through. They stay with it all the way to the final install.</p>
+        <p>Most of our work is close to home. We work on <a href="/locations/punta-gorda">Punta Gorda</a> homes, from the old downtown to Punta Gorda Isles. We work on canal-front houses across the river in <a href="/locations/port-charlotte">Port Charlotte</a>. We work on newer builds in <a href="/locations/north-port">North Port</a>. We also design homes in <a href="/locations/englewood">Englewood</a>, <a href="/locations/boca-grande">Boca Grande</a>, <a href="/locations/venice">Venice</a> and <a href="/locations/sarasota">Sarasota</a>.</p>
         <h3>How a project starts</h3>
-        <p>Every project begins with an in-home consultation, and the initial consultation is free, a $250 value. From there we plan the layout, the color and the finishes, and present your selections as real samples laid out in our studio, not just mood boards. We have access to to-the-trade fabric and furniture lines sold only through designers, and we handle furniture ordering, receiving, delivery and placement. Start with <a href="/services/interior-design">full interior design</a>, <a href="/services/kitchen-bath-design">kitchen and bath design</a>, <a href="/services/new-construction-design">new construction design</a> or a <a href="/services/color-consultation">color consultation</a>, or see finished rooms in the <a href="/portfolio">portfolio</a>.</p>
+        <p>Every project starts with a consultation in your home. The first consultation is free. It is a $250 value. Then we plan the layout, the color and the finishes. We show you real samples, laid out in our studio. You get more than mood boards. We can get to-the-trade fabric and furniture lines. Those are sold only through designers. We also handle your furniture. We order it, receive it, bring it and set it in place. Start with <a href="/services/interior-design">full interior design</a>, <a href="/services/kitchen-bath-design">kitchen and bath design</a>, <a href="/services/new-construction-design">new construction design</a> or a <a href="/services/color-consultation">color consultation</a>. Or see finished rooms in <a href="/portfolio">our work</a>.</p>
       </div>
       <div class="section-cta">
         <a class="btn btn-primary" href="tel:+19414771313">Call (941) 477-1313</a>

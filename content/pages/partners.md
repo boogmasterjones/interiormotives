@@ -1,8 +1,8 @@
 ---
 title: "Our Partners | Interior Motives Design, Southwest Florida"
-description: "The trade partners, vendors, and showrooms Interior Motives Design works with to bring Southwest Florida interior design and renovation projects to life."
+description: "Meet the trade partners, vendors and showrooms we work with. They help us bring our design and remodel jobs to life."
 heading: "The People We Build With"
-subheading: "Good design is a team sport. Behind every finished room is a network of trade partners, workrooms, and showrooms we trust to execute the details exactly as drawn."
+subheading: "Good design is a team sport. Behind each finished room is a group of trade partners, workrooms and showrooms. We trust them to build each detail just as drawn."
 path: "/partners"
 ---
 
@@ -12,7 +12,7 @@ path: "/partners"
         <p class="breadcrumbs"><a href="/">Home</a> › Our Partners</p>
         <p class="eyebrow">Our Partners</p>
         <h1>The People We Build With</h1>
-        <p class="lede">Good design is a team sport. Behind every finished room is a network of trade partners, workrooms, and showrooms we trust to execute the details exactly as drawn.</p>
+        <p class="lede">Good design is a team sport. Behind each finished room is a group of trade partners, workrooms and showrooms. We trust them to build each detail just as drawn.</p>
       </div>
       <div class="img-frame">
         <img src="/images/portfolio/studio-material-selections.jpg" alt="Rug, fabric, and wallcovering selections laid out on the studio table" loading="eager">
@@ -47,8 +47,8 @@ path: "/partners"
           <p class="eyebrow">Why It Matters</p>
           <h2>Trusted Hands for Every Detail</h2>
           <div class="rule"></div>
-          <p class="lede">From cabinetry and countertops to window treatments, upholstery, and installation, we bring in specialists we've worked with before — so the finish matches the plan and the timeline holds.</p>
-          <p class="lede">Interested in working with Interior Motives Design as a trade partner or vendor? We'd love to hear from you.</p>
+          <p class="lede">We bring in pros we've worked with before. They do cabinets and counters. They do window treatments, upholstery and installs. So the finish matches the plan. And the timeline holds.</p>
+          <p class="lede">Want to work with us as a trade partner or vendor? We'd love to hear from you.</p>
           <div class="cta-pair" style="margin-top:1.5rem;">
             <a class="btn btn-primary" href="mailto:Info@InteriorMotives1.com">Email the Studio</a>
             <a class="btn" href="/contact">Contact Us</a>

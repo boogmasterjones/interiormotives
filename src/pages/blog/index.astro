@@ -7,7 +7,7 @@ import { site } from '../../lib/site';
 const posts = await getPosts();
 const jsonLd = [breadcrumbSchema([{ name: 'Home', path: '/' }, { name: 'Blog', path: '/blog' }])];
 const title = "Design Journal | Interior Motives Design";
-const description = "Ideas, advice and behind-the-scenes notes on designing Southwest Florida homes from the Interior Motives Design team in Charlotte Harbor.";
+const description = "Ideas, tips and notes from our team in Charlotte Harbor. We share how we design Southwest Florida homes.";
 ---
 
 <Base title={title} description={description} jsonLd={jsonLd}>
@@ -17,14 +17,14 @@ const description = "Ideas, advice and behind-the-scenes notes on designing Sout
         <p class="breadcrumbs"><a href="/">Home</a> &rsaquo; Journal</p>
         <p class="eyebrow">Journal</p>
         <h1>Design Ideas &amp; Advice</h1>
-        <p class="lede">Notes from our designers on color, layout, furnishings and making a Southwest Florida home feel finished.</p>
+        <p class="lede">Notes from our designers on color, layout and furniture. Plus how to make a Southwest Florida home feel done.</p>
       </div>
     </div>
   </section>
   <section class="section band-white">
     <div class="container">
       <div class="card-grid">
-      {posts.length === 0 && <p>New articles are coming soon.</p>}
+      {posts.length === 0 && <p>New posts are coming soon.</p>}
       {posts.map((p) => (
         <div class="card service-card">
           {p.data.category && <p class="eyebrow">{p.data.category}</p>}
