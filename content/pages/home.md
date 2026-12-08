@@ -1,8 +1,8 @@
 ---
 title: "Interior Motives Design | Interior Designer in Punta Gorda, FL"
-description: "Owner-led design and remodel studio in Charlotte Harbor, Punta Gorda. We have 20+ years and 500+ jobs. Your first visit is free. Call us."
+description: "Owner-led design and remodel studio in Punta Gorda. We have 20+ years and 500+ jobs. Your first visit is free. Call us."
 heading: "Punta Gorda Interior Design. Inspired by You."
-subheading: "An owner-led design studio in Charlotte Harbor. We make homes look great across Punta Gorda, Port Charlotte, Sarasota and the Gulf Coast. One room or the whole house."
+subheading: "An owner-led design studio in Punta Gorda. We make homes look great across Punta Gorda, Port Charlotte, Sarasota and the Gulf Coast. One room or the whole house."
 path: "/"
 bodyClass: "home"
 updatedAt: 2026-11-07
@@ -13,7 +13,7 @@ updatedAt: 2026-11-07
       <div class="hero-copy">
         <img class="hero-logo-mark" src="/images/brand/logo-white.png" alt="Interior Motives Design" width="316" height="190">
         <h1>Punta Gorda Interior Design. <span class="h1-accent">Inspired by You.</span></h1>
-        <p class="lede">An owner-led design studio in Charlotte Harbor. We make homes look great across Punta Gorda, Port Charlotte, Sarasota and the Gulf Coast. One room or the whole house.</p>
+        <p class="lede">An owner-led design studio in Punta Gorda. We make homes look great across Punta Gorda, Port Charlotte, Sarasota and the Gulf Coast. One room or the whole house.</p>
         <div class="cta-pair">
           <a class="btn btn-brass btn-lg" href="#consultation">Request a Free Consultation</a>
           <a class="btn btn-ghost btn-lg" href="tel:+19414771313">
@@ -196,7 +196,7 @@ updatedAt: 2026-11-07
             </li>
             <li>
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-              <span>4288 Pinnacle St, Punta Gorda, FL 33980<small>Our Charlotte Harbor studio. We serve Sarasota, Charlotte &amp; Lee Counties.</small></span>
+              <span>4288 Pinnacle St, Punta Gorda, FL 33980<small>Our Punta Gorda studio. We serve Sarasota, Charlotte &amp; Lee Counties.</small></span>
             </li>
           </ul>
         </div>
@@ -280,7 +280,7 @@ updatedAt: 2026-11-07
     <div class="container">
       <div class="prose" style="max-width:780px;margin-inline:auto;">
         <h2>Interior Designers for Punta Gorda, Port Charlotte &amp; Charlotte Harbor</h2>
-        <p>We're Interior Motives Design. We are an owner-led design and remodel studio in Charlotte Harbor. We sit on the north shore of the Peace River. Downtown Punta Gorda is right across the water. We, Holly and Lori, have designed Southwest Florida homes for more than 20 years. We have done 500+ projects. Some are one room. Some are the whole house. One team does both the design and the remodel. So the people who draw your plan are the same people who see it through. They stay with it all the way to the final install.</p>
+        <p>We're Interior Motives Design. We are an owner-led design and remodel studio in Punta Gorda. We sit on the north shore of the Peace River. Downtown is right across the water. We, Holly and Lori, have designed Southwest Florida homes for more than 20 years. We have done 500+ projects. Some are one room. Some are the whole house. One team does both the design and the remodel. So the people who draw your plan are the same people who see it through. They stay with it all the way to the final install.</p>
         <p>Most of our work is close to home. We work on <a href="/locations/punta-gorda">Punta Gorda</a> homes, from the old downtown to Punta Gorda Isles. We work on canal-front houses across the river in <a href="/locations/port-charlotte">Port Charlotte</a>. We work on newer builds in <a href="/locations/north-port">North Port</a>. We also design homes in <a href="/locations/englewood">Englewood</a>, <a href="/locations/boca-grande">Boca Grande</a>, <a href="/locations/venice">Venice</a> and <a href="/locations/sarasota">Sarasota</a>.</p>
         <h3>How a project starts</h3>
         <p>Every project starts with a consultation in your home. The first consultation is free. It is a $250 value. Then we plan the layout, the color and the finishes. We show you real samples, laid out in our studio. You get more than mood boards. We can get to-the-trade fabric and furniture lines. Those are sold only through designers. We also handle your furniture. We order it, receive it, bring it and set it in place. Start with <a href="/services/interior-design">full interior design</a>, <a href="/services/kitchen-bath-design">kitchen and bath design</a>, <a href="/services/new-construction-design">new construction design</a> or a <a href="/services/color-consultation">color consultation</a>. Or see finished rooms in <a href="/portfolio">our work</a>.</p>

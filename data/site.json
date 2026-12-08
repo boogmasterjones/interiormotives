@@ -13,7 +13,7 @@
     "kind": "operating",
     "schemaType": "ProfessionalService",
     "tagline": "Interior design and renovation design for Southwest Florida homes.",
-    "description": "Interior Motives Design is an owner-led interior design and renovation studio in Charlotte Harbor, Punta Gorda, FL, designing homes across Charlotte, Sarasota and Lee Counties: whole-home design, space planning, kitchen and bath design, color, fabrics, furniture, lighting and window treatments.",
+    "description": "Interior Motives Design is an owner-led interior design and renovation studio in Punta Gorda, FL, designing homes across Charlotte, Sarasota and Lee Counties: whole-home design, space planning, kitchen and bath design, color, fabrics, furniture, lighting and window treatments.",
     "phone": "(941) 477-1313",
     "email": "Info@InteriorMotives1.com",
     "regionLabel": "Punta Gorda, Charlotte Harbor & Southwest Florida",
@@ -29,21 +29,7 @@
       "postalCode": "33980",
       "showOnSite": true
     },
-    "hours": [
-      {
-        "days": [
-          "Monday",
-          "Tuesday",
-          "Wednesday",
-          "Thursday",
-          "Friday",
-          "Saturday",
-          "Sunday"
-        ],
-        "opens": "00:00",
-        "closes": "23:59"
-      }
-    ],
+    "hours": [],
     "sameAs": [
       "https://www.facebook.com/1370709566124673",
       "https://www.instagram.com/interiormotives_design/"

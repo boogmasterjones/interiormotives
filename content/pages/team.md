@@ -1,8 +1,8 @@
 ---
 title: "Meet Holly & Lori, Interior Designers in Punta Gorda, FL"
-description: "Meet Holly, Lori and Margaret. We are the owner-led team at Interior Motives Design in Charlotte Harbor, Punta Gorda. We have 20+ years in SWFL."
+description: "Meet Holly, Lori and Margaret. We are the owner-led team at Interior Motives Design in Punta Gorda. We have 20+ years in SWFL."
 heading: "Meet the Interior Motives Design Team"
-subheading: "We are a small, owner-led studio in Charlotte Harbor. Holly and Lori are two designers. Each has run her own firm. Margaret is our design coordinator. She came to design from drawing house plans."
+subheading: "We are a small, owner-led studio in Punta Gorda. Holly and Lori are two designers. Each has run her own firm. Margaret is our design coordinator. She came to design from drawing house plans."
 path: "/team"
 updatedAt: 2026-10-30
 ---
@@ -13,7 +13,7 @@ updatedAt: 2026-10-30
         <p class="breadcrumbs"><a href="/">Home</a> › Meet the Team</p>
         <p class="eyebrow">Our People</p>
         <h1>Meet the Interior Motives Design Team</h1>
-        <p class="lede">We are a small, owner-led studio in Charlotte Harbor. Holly and Lori are two designers. Each has run her own firm. Margaret is our design coordinator. She came to design from drawing house plans.</p>
+        <p class="lede">We are a small, owner-led studio in Punta Gorda. Holly and Lori are two designers. Each has run her own firm. Margaret is our design coordinator. She came to design from drawing house plans.</p>
         <div class="cta-pair">
           <a class="btn btn-primary" href="/contact">Request a Consultation</a>
           <a class="btn" href="tel:+19414771313">Call (941) 477-1313</a>
@@ -68,7 +68,7 @@ updatedAt: 2026-10-30
           <p class="eyebrow">How the Studio Began</p>
           <h2>Two Firms’ Worth of Know-How, One Studio</h2>
           <div class="rule"></div>
-          <p class="lede">Holly and Lori met in 2023 in Punta Gorda. They soon became partners. They put their skills together. Then they opened the Interior Motives Design Studio in Charlotte Harbor.</p>
+          <p class="lede">Holly and Lori met in 2023 in Punta Gorda. They soon became partners. They put their skills together. Then they opened the Interior Motives Design Studio in Punta Gorda.</p>
           <p class="lede">Their love of design lives on. They make beautiful rooms all over Florida.</p>
         </div>
       </div>
@@ -122,7 +122,7 @@ updatedAt: 2026-10-30
         <li><h3>We Listen First</h3><p>The first consultation is free. It's mostly us asking how you live.</p></li>
         <li><h3>You See It Before You Buy It</h3><p>We show you layouts, colors and picks. You look them over before we order a thing.</p></li>
         <li><h3>Same Team, Start to Finish</h3><p>The people who design your space are the same people who run the install.</p></li>
-        <li><h3>By Appointment</h3><p>We meet you at your home or at our studio in Charlotte Harbor. We go where the project needs.</p></li>
+        <li><h3>By Appointment</h3><p>We meet you at your home or at our studio in Punta Gorda. We go where the project needs.</p></li>
       </ol>
     </div>
   </section>

@@ -11,7 +11,7 @@ faqs:
   - question: "Do you only design or do you remodel too?"
     answer: "Both. One team does the design and the remodel. We go from the first layout to the final install. So your plan never gets handed from a designer to some other firm."
   - question: "Where is your studio?"
-    answer: "Our studio is in Charlotte Harbor. It is just across the Peace River from downtown Punta Gorda. Studio visits are by appointment. Every project starts with a consultation in your home."
+    answer: "Our studio is in Punta Gorda. It is just across the Peace River from downtown. Studio visits are by appointment. Every project starts with a consultation in your home."
   - question: "Which areas do you serve?"
     answer: "We serve Charlotte, Sarasota and Lee Counties. Most of our work is in Punta Gorda, Port Charlotte, Charlotte Harbor and North Port. We also design homes in Englewood, Boca Grande and Venice. We design homes in Nokomis, Sarasota and Cape Coral too."
   - question: "Can you work with furniture we already own?"
@@ -123,7 +123,7 @@ updatedAt: 2026-10-30
     <div class="container">
       <div class="prose" style="max-width:780px;margin-inline:auto;">
         <h2>Interior Design for Punta Gorda, Port Charlotte &amp; Charlotte Harbor Homes</h2>
-        <p>Our design studio is in Charlotte Harbor. It sits on the north shore of the Peace River, across from downtown Punta Gorda. So most of our clients live a short drive away. They live in <a href="/locations/punta-gorda">Punta Gorda</a>, <a href="/locations/port-charlotte">Port Charlotte</a>, Charlotte Harbor and <a href="/locations/north-port">North Port</a>. We are Holly and Lori. We have designed Southwest Florida homes for more than 20 years. We have done 500+ projects. We still lead every project ourselves.</p>
+        <p>Our design studio is in Punta Gorda. It sits on the north shore of the Peace River, across from downtown. So most of our clients live a short drive away. They live in <a href="/locations/punta-gorda">Punta Gorda</a>, <a href="/locations/port-charlotte">Port Charlotte</a>, Charlotte Harbor and <a href="/locations/north-port">North Port</a>. We are Holly and Lori. We have designed Southwest Florida homes for more than 20 years. We have done 500+ projects. We still lead every project ourselves.</p>
         <p>A home here is not like a home up north. Afternoon sun pours through big sliders. It fades fabrics and rugs. Near the harbor, damp air and salt air change how wood and metal age. They change natural fibers too. Most homes have tile floors. Most have an open great room. It runs right out to the lanai or the pool. Good design in Punta Gorda and Port Charlotte plans for all of that. So the room still looks right in August. And it still looks right in ten years.</p>
         <p>Many of our clients live here only part of the year. Some are building a new home. We handle furniture ordering, receiving, delivery and placement. So a home can be furnished and finished before you arrive for the season. And new builds can be planned with the builder from the very first picks. Read our guide to <a href="/blog/furnish-florida-condo-before-season">furnishing a Florida condo before season</a>. Then read <a href="/blog/new-construction-home-design-decisions-early">what to decide early in a new build</a>.</p>
         <h2>Why Home Owners Choose Interior Motives Design</h2>
@@ -149,7 +149,7 @@ updatedAt: 2026-10-30
           </details>
           <details>
             <summary>Where is your studio?</summary>
-            <p>Our studio is in Charlotte Harbor. It is just across the Peace River from downtown Punta Gorda. Studio visits are by appointment. Every project starts with a consultation in your home.</p>
+            <p>Our studio is in Punta Gorda. It is just across the Peace River from downtown. Studio visits are by appointment. Every project starts with a consultation in your home.</p>
           </details>
           <details>
             <summary>Which areas do you serve?</summary>

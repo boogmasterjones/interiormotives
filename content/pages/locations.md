@@ -1,8 +1,8 @@
 ---
 title: "Interior Design Service Area: Charlotte, Sarasota & Lee County"
-description: "Design and remodel help from our Charlotte Harbor studio. We serve Punta Gorda, Port Charlotte, North Port, Englewood, Venice and more. 20+ years. 500+ projects."
+description: "Design and remodel help from our Punta Gorda studio. We serve Punta Gorda, Port Charlotte, North Port, Englewood, Venice and more. 20+ years. 500+ projects."
 heading: "Interior Design Across Charlotte, Sarasota & Lee Counties"
-subheading: "Our studio is in Charlotte Harbor, Punta Gorda. We design and remodel homes from Boca Grande to Sarasota. We have Punta Gorda and Port Charlotte right on our doorstep."
+subheading: "Our studio is in Punta Gorda. We design and remodel homes from Boca Grande to Sarasota. We have Punta Gorda and Port Charlotte right on our doorstep."
 path: "/locations"
 updatedAt: 2026-10-30
 ---
@@ -13,7 +13,7 @@ updatedAt: 2026-10-30
       <p class="breadcrumbs"><a href="/">Home</a> › Service Area</p>
       <p class="eyebrow">Service Area</p>
       <h1>Interior Design Across Charlotte, Sarasota &amp; Lee Counties</h1>
-      <p class="lede">Our studio is in Charlotte Harbor, Punta Gorda. We design and remodel homes from Boca Grande to Sarasota. We have Punta Gorda and Port Charlotte right on our doorstep.</p>
+      <p class="lede">Our studio is in Punta Gorda. We design and remodel homes from Boca Grande to Sarasota. We have Punta Gorda and Port Charlotte right on our doorstep.</p>
     </div>
       <div class="img-frame"><img src="/images/portfolio/outdoor-lanai-kitchen.jpg" alt="Outdoor lanai kitchen and dining with water views in Southwest Florida" loading="eager"></div>
     </div>
@@ -66,7 +66,7 @@ updatedAt: 2026-10-30
     <div class="container">
       <div class="prose" style="max-width:780px;margin-inline:auto;">
         <h2>Where Our Interior Designers Work</h2>
-        <p>Our studio sits in Charlotte Harbor. It is on the north shore of the Peace River, across from downtown Punta Gorda. So homes in Punta Gorda, Port Charlotte and Charlotte Harbor are a short drive away. Every project starts with a consultation in your home. We show your picks as real samples, laid out in our studio. You get more than mood boards.</p>
+        <p>Our studio sits in Punta Gorda. It is on the north shore of the Peace River, across from downtown Punta Gorda. So homes in Punta Gorda, Port Charlotte and Charlotte Harbor are a short drive away. Every project starts with a consultation in your home. We show your picks as real samples, laid out in our studio. You get more than mood boards.</p>
         <p>We also take on design and remodel work in Cape Coral and Nokomis. We work in the rest of Charlotte, Sarasota and Lee Counties too. Is your home not on the list above? Call us. The first consultation is free, a $250 value. It is the quickest way to see if we are the right fit.</p>
       </div>
     </div>

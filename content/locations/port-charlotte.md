@@ -1,6 +1,6 @@
 ---
 title: "Interior Designer in Port Charlotte, FL | Interior Motives"
-description: "Interior design and remodels in Port Charlotte, FL. We are just across the Peace River in Charlotte Harbor. Canal-front homes. 20+ years. 500+ jobs."
+description: "Interior design and remodels in Port Charlotte, FL. Our Punta Gorda studio is a few minutes away. Canal-front homes. 20+ years. 500+ jobs."
 name: "Port Charlotte, FL"
 heading: "Interior Designer in Port Charlotte, FL"
 summary: "This town was laid out in the 1950s around a long chain of canals. Many homes are classic Florida ranch homes on the water. We design for that layout and that way of life."
@@ -13,7 +13,7 @@ faqs:
   - question: "Do you work on canal-front homes in Port Charlotte?"
     answer: "Yes. We design canal-front homes across Port Charlotte. We pick layouts, window treatments and fabrics for the view. We pick them for the sun and the damp air too."
   - question: "How far is your studio from Port Charlotte?"
-    answer: "Our studio is in Charlotte Harbor. It is a few minutes from most of Port Charlotte. Studio visits are by appointment. The first consultation happens in your home."
+    answer: "Our studio is in Punta Gorda. It is a few minutes from most of Port Charlotte. Studio visits are by appointment. The first consultation happens in your home."
 updatedAt: 2026-10-30
 ---
 
@@ -79,7 +79,7 @@ updatedAt: 2026-10-30
         <p>This town grew from the late 1950s as a planned town. It was laid out around long canals. Its streets are lined with one-story ranch homes. Now more than 50,000 people live here. Many of those houses still have their first closed kitchen and small baths. Their rooms are still cut off from each other. That is why so many people here ask for space planning. They ask for kitchen and bath remodels too.</p>
         <p>Canal-front homes bring the same questions we see across Charlotte Harbor. How should the furniture face the water? How do you stop glare through big sliders? Which fabrics, rugs and finishes stand up to sun and damp air? Newer homes and condos here bring the other side. They have a blank, open floor plan. It needs warmth and color. It needs a layout that works.</p>
         <h2>Just Across the River from Our Studio</h2>
-        <p>Our studio is in Charlotte Harbor. It is a few minutes from most of Port Charlotte. So it is easy to meet in your home for the consultation. It is easy to come back to measure. And you can visit the studio to see your picks laid out as real samples.</p>
+        <p>Our studio is in Punta Gorda. It is a few minutes from most of Port Charlotte. So it is easy to meet in your home for the consultation. It is easy to come back to measure. And you can visit the studio to see your picks laid out as real samples.</p>
         <blockquote><p>We hired Lori to help us with the past two homes we built. She is very knowledgeable, creative  and fun to work with. I took my ideas and inspirations to her and she helped facilitate my dreams into reality! She was awesome to work with!</p></blockquote>
         <p><strong>Rosi B.</strong>, Google review, October 2026</p>
         <h2>Questions About Interior Design in Port Charlotte</h2>
@@ -94,7 +94,7 @@ updatedAt: 2026-10-30
           </details>
           <details>
             <summary>How far is your studio from Port Charlotte?</summary>
-            <p>Our studio is in Charlotte Harbor. It is a few minutes from most of Port Charlotte. Studio visits are by appointment. The first consultation happens in your home.</p>
+            <p>Our studio is in Punta Gorda. It is a few minutes from most of Port Charlotte. Studio visits are by appointment. The first consultation happens in your home.</p>
           </details>
         </div>
         <h2>Interior Designer Near You in Port Charlotte</h2>

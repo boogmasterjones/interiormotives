@@ -29,7 +29,7 @@ updatedAt: 2026-10-30
     <div class="container">
       <h2>Designing for Englewood Homes</h2>
       <p class="lede" style="margin-bottom:1.25rem;">This town sits on both sides of the Sarasota–Charlotte county line. Its homes fit that easygoing spot between Venice and Port Charlotte. There are Old Florida cottages near the historic Dearborn Street district. There are canal and bayfront homes along Lemon Bay. There are beach condos and vacation homes out on Manasota Key. Many are second homes. Many are family houses owned for years. They are ready for a refresh.</p>
-      <p class="lede">Salt air, sand and strong Gulf light shape the choices here. We use tough fabrics and finishes that hold up to damp air. We use window treatments that tame the glare and still show the water. We are a short drive away in Charlotte Harbor. So a consultation in your home is easy to set up.</p>
+      <p class="lede">Salt air, sand and strong Gulf light shape the choices here. We use tough fabrics and finishes that hold up to damp air. We use window treatments that tame the glare and still show the water. We are a short drive away in Punta Gorda. So a consultation in your home is easy to set up.</p>
     </div>
   </section>
   <section class="section band-sky">
@@ -70,7 +70,7 @@ updatedAt: 2026-10-30
       <div class="prose" style="max-width:780px;margin-inline:auto;">
         <h2>Interior Designer Near You in Englewood</h2>
         <p>Homes here split between the beach and the bay. Manasota Key houses need furniture and fabrics built for sand and salt air. There are canal-front homes on Lemon Bay. Older cottages here do best with a careful update, not a gut job. Many are homes used just for the season. So we often furnish and finish a house before its owners arrive. We order the furniture. We receive it, bring it in and set it in place.</p>
-        <p>Our studio is in Charlotte Harbor, close by in Charlotte County. We, Holly and Lori, lead every project. We have more than 20 years designing Southwest Florida homes. We have done 500+ projects. The first consultation is free, a $250 value.</p>
+        <p>Our studio is in Punta Gorda, close by in Charlotte County. We, Holly and Lori, lead every project. We have more than 20 years designing Southwest Florida homes. We have done 500+ projects. The first consultation is free, a $250 value.</p>
         <h3>Design services in Englewood</h3>
         <ul>
           <li><a href="/services/interior-design">Interior design</a> for beach and bay homes</li>

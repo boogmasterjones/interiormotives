@@ -1,6 +1,6 @@
 ---
 title: "Interior Designer in Punta Gorda, FL | Interior Motives"
-description: "Interior design and remodels in Punta Gorda, FL, from our Charlotte Harbor studio. Downtown, Punta Gorda Isles and Burnt Store homes. 20+ years. 500+ jobs."
+description: "Interior design and remodels in Punta Gorda, FL, from our Punta Gorda studio. Downtown, Punta Gorda Isles and Burnt Store homes. 20+ years. 500+ jobs."
 name: "Punta Gorda, FL"
 heading: "Interior Designer in Punta Gorda, FL"
 summary: "Our home city has a walkable, historic downtown on Charlotte Harbor. It also has newer homes on the water. Each needs its own kind of design. We are at home with both."
@@ -9,7 +9,7 @@ city: "Punta Gorda"
 region: "FL"
 faqs:
   - question: "Do you design homes in Punta Gorda Isles and Burnt Store Isles?"
-    answer: "Yes. We design homes all over Punta Gorda. That takes in Punta Gorda Isles and Burnt Store Isles. It takes in the Burnt Store Road areas and the historic downtown. Our studio in Charlotte Harbor is only minutes away."
+    answer: "Yes. We design homes all over Punta Gorda. That takes in Punta Gorda Isles and Burnt Store Isles. It takes in the Burnt Store Road areas and the historic downtown. Our studio in Punta Gorda is only minutes away."
   - question: "Can you get a seasonal home ready before we arrive?"
     answer: "Yes. We order the furniture. We receive it, bring it in and set it in place. So your home can be furnished and finished before you come down for the season."
   - question: "How do we get started?"
@@ -76,7 +76,7 @@ updatedAt: 2026-10-30
     <div class="container">
       <div class="prose" style="max-width:780px;margin-inline:auto;">
         <h2>The Punta Gorda Areas We Design For</h2>
-        <p>This city of about 20,000 people sits where the Peace River meets Charlotte Harbor. Our studio sits just across the Peace River in Charlotte Harbor. Much of the downtown was rebuilt after Hurricane Charley in 2004. So homes near the Harborwalk and Fishermen's Village vary a lot. Some are restored old Florida houses. Some are newer builds. Each one calls for its own design plan.</p>
+        <p>This city of about 20,000 people sits where the Peace River meets Charlotte Harbor. Our studio is just across the Peace River from downtown. Much of the downtown was rebuilt after Hurricane Charley in 2004. So homes near the Harborwalk and Fishermen's Village vary a lot. Some are restored old Florida houses. Some are newer builds. Each one calls for its own design plan.</p>
         <p>Two areas are built on canals. In Punta Gorda Isles and Burnt Store Isles, nearly every home faces the water. Design there starts with the view. Furniture should not turn its back on the lanai. Window treatments should cut afternoon glare and still show the canal. Fabrics should stand up to sun and salt air. South along Burnt Store Road, newer areas bring new-build choices. There we work with the builder from the first picks.</p>
         <p>Many owners here stay just for the season. So we often furnish and finish a home before its owners arrive. We order the furniture. We receive it, bring it in and set it in place.</p>
         <h2>A Punta Gorda Client in Their Own Words</h2>
@@ -86,7 +86,7 @@ updatedAt: 2026-10-30
         <div class="faq">
           <details>
             <summary>Do you design homes in Punta Gorda Isles and Burnt Store Isles?</summary>
-            <p>Yes. We design homes all over Punta Gorda. That takes in Punta Gorda Isles and Burnt Store Isles. It takes in the Burnt Store Road areas and the historic downtown. Our studio in Charlotte Harbor is only minutes away.</p>
+            <p>Yes. We design homes all over Punta Gorda. That takes in Punta Gorda Isles and Burnt Store Isles. It takes in the Burnt Store Road areas and the historic downtown. Our studio in Punta Gorda is only minutes away.</p>
           </details>
           <details>
             <summary>Can you get a seasonal home ready before we arrive?</summary>

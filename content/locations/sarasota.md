@@ -70,7 +70,7 @@ updatedAt: 2026-10-30
       <div class="prose" style="max-width:780px;margin-inline:auto;">
         <h2>Interior Designer Near You in Sarasota</h2>
         <p>Homes here cover a wide range. There are downtown condos that look out on the bay. There are historic bungalows and Siesta Key beach houses. The job changes with each one. Condos most often need furniture sized to the space. They need colors that make the most of the view. Older homes need an update that keeps their charm.</p>
-        <p>Our studio is in Charlotte Harbor, south along US 41. We design and remodel homes across Sarasota County. We, Holly and Lori, lead every project. We have more than 20 years designing Southwest Florida homes. We have done 500+ projects. The first consultation is free, a $250 value.</p>
+        <p>Our studio is in Punta Gorda, south along US 41. We design and remodel homes across Sarasota County. We, Holly and Lori, lead every project. We have more than 20 years designing Southwest Florida homes. We have done 500+ projects. The first consultation is free, a $250 value.</p>
         <h3>Design services in Sarasota</h3>
         <ul>
           <li><a href="/services/interior-design">Interior design</a> for condos and homes</li>

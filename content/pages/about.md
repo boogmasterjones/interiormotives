@@ -1,8 +1,8 @@
 ---
 title: "About Our Punta Gorda Interior Design & Renovation Studio"
-description: "Meet our owner-led studio in Charlotte Harbor, Punta Gorda. We design and remodel homes. We have done it for 20+ years, with 500+ jobs."
+description: "Meet our owner-led studio in Punta Gorda. We design and remodel homes. We have done it for 20+ years, with 500+ jobs."
 heading: "20+ Years of Southwest Florida Interior Design & Remodels"
-subheading: "We are an owner-led studio in Charlotte Harbor. We help Southwest Florida home owners turn houses into homes they love. We do one-room refreshes. We do whole-home remodels too."
+subheading: "We are an owner-led studio in Punta Gorda. We help Southwest Florida home owners turn houses into homes they love. We do one-room refreshes. We do whole-home remodels too."
 path: "/about"
 updatedAt: 2026-10-30
 ---
@@ -13,7 +13,7 @@ updatedAt: 2026-10-30
         <p class="breadcrumbs"><a href="/">Home</a> › About</p>
         <p class="eyebrow">About Us</p>
         <h1>20+ Years of Southwest Florida Interior Design &amp; Remodels</h1>
-        <p class="lede">We are an owner-led studio in Charlotte Harbor. We help Southwest Florida home owners turn houses into homes they love. We do one-room refreshes. We do whole-home remodels too.</p>
+        <p class="lede">We are an owner-led studio in Punta Gorda. We help Southwest Florida home owners turn houses into homes they love. We do one-room refreshes. We do whole-home remodels too.</p>
         <div class="cta-pair">
           <a class="btn btn-primary" href="/contact">Request a Consultation</a>
           <a class="btn" href="tel:+19414771313">Call (941) 477-1313</a>
@@ -29,7 +29,7 @@ updatedAt: 2026-10-30
       <div>
         <p class="eyebrow">Our Approach</p>
         <h2>Design and Remodel, Start to Finish</h2>
-        <p class="lede" style="margin-block:1.25rem;">We're an owner-led design and remodel studio in Charlotte Harbor, Punta Gorda. We serve Port Charlotte, Sarasota and the Gulf Coast around them. Some studios only design. We carry each project all the way through. We go from the first layout sketch to the last piece put in. A builder may add design at the end. With us, design is built into all we do from the start.</p>
+        <p class="lede" style="margin-block:1.25rem;">We're an owner-led design and remodel studio in Punta Gorda. We serve Port Charlotte, Sarasota and the Gulf Coast around them. Some studios only design. We carry each project all the way through. We go from the first layout sketch to the last piece put in. A builder may add design at the end. With us, design is built into all we do from the start.</p>
         <p class="lede" style="margin-bottom:1.25rem;">We have done over 500 projects. That mix still sets us apart. One team owns how a room looks and how it's built.</p>
         <p class="lede">Two working designers own and run the studio. They are Holly and Lori. Together they have decades of time owning and running design firms across Florida. <a class="text-link" href="/team">Meet the team →</a></p>
       </div>

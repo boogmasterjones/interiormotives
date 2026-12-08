@@ -70,7 +70,7 @@ updatedAt: 2026-10-30
       <div class="prose" style="max-width:780px;margin-inline:auto;">
         <h2>Interior Designer Near You in North Port</h2>
         <p>Most homes here are newer. So the design work is less about undoing old choices. It is more about making a new house feel like yours. That means warm colors and furniture sized to open rooms. It means window treatments for big sliders. For homes still being built, it means picks made with the builder.</p>
-        <p>Our studio is in Charlotte Harbor, a short drive down US 41. We, Holly and Lori, lead every project. We have more than 20 years designing Southwest Florida homes. We have done 500+ projects. The first consultation is free, a $250 value.</p>
+        <p>Our studio is in Punta Gorda, a short drive down US 41. We, Holly and Lori, lead every project. We have more than 20 years designing Southwest Florida homes. We have done 500+ projects. The first consultation is free, a $250 value.</p>
         <h3>Design services in North Port</h3>
         <ul>
           <li><a href="/services/new-construction-design">New construction design</a></li>

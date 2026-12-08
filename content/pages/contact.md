@@ -1,14 +1,14 @@
 ---
 title: "Contact Interior Motives Design, Punta Gorda Interior Designers"
-description: "Book a free first consultation with Interior Motives Design. It is a $250 value. We are designers in Charlotte Harbor, Punta Gorda. Call (941) 477-1313."
+description: "Book a free first consultation with Interior Motives Design. It is a $250 value. We are designers in Punta Gorda. Call (941) 477-1313."
 heading: "Contact Our Punta Gorda Interior Design Studio"
-subheading: "Send the form, call or email. The first consultation is free. It is a $250 value. We meet by appointment at your home or at our studio in Charlotte Harbor."
+subheading: "Send the form, call or email. The first consultation is free. It is a $250 value. We meet by appointment at your home or at our studio in Punta Gorda."
 path: "/contact"
 faqs:
   - question: "What happens after I send the form?"
     answer: "We call you to talk through your project. We set up your first consultation. It is free, a $250 value. Every project starts with a consultation in your home."
   - question: "Can I visit the studio?"
-    answer: "Yes, by appointment. Our studio is in Charlotte Harbor. It is just across the Peace River from downtown Punta Gorda. It is where we lay out your picks as real samples."
+    answer: "Yes, by appointment. Our studio is in Punta Gorda. It is just across the Peace River from downtown. It is where we lay out your picks as real samples."
   - question: "Do you work outside Punta Gorda?"
     answer: "Yes. We design and remodel homes across Charlotte, Sarasota and Lee Counties. That takes in Port Charlotte, North Port, Englewood and Boca Grande. It also takes in Venice, Nokomis, Sarasota and Cape Coral."
   - question: "Is it a problem if my project is small?"
@@ -22,7 +22,7 @@ updatedAt: 2026-10-30
       <p class="breadcrumbs"><a href="/">Home</a> › Contact</p>
       <p class="eyebrow">Contact</p>
       <h1>Contact Our Punta Gorda Interior Design Studio</h1>
-      <p class="lede">Send the form, call or email. The first consultation is free. It is a $250 value. We meet by appointment at your home or at our studio in Charlotte Harbor.</p>
+      <p class="lede">Send the form, call or email. The first consultation is free. It is a $250 value. We meet by appointment at your home or at our studio in Punta Gorda.</p>
       </div>
       <div class="img-frame"><img src="/images/team/holly-and-lori.jpg" alt="Holly and Lori reviewing wallcovering samples together in a design showroom" loading="eager"></div>
     </div>
@@ -134,7 +134,7 @@ updatedAt: 2026-10-30
             </li>
             <li>
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-              <span>4288 Pinnacle St, Punta Gorda, FL 33980<small>Our Charlotte Harbor studio. Visits by appointment.</small></span>
+              <span>4288 Pinnacle St, Punta Gorda, FL 33980<small>Our Punta Gorda studio. Visits by appointment.</small></span>
             </li>
           </ul>
         </div>
@@ -166,7 +166,7 @@ updatedAt: 2026-10-30
     <div class="container">
       <div class="prose" style="max-width:780px;margin-inline:auto;">
         <h2>What Happens When You Get in Touch</h2>
-        <p>Send the form or call (941) 477-1313. We will talk through your project. Then we set up your first consultation. It is free, a $250 value. It takes place in your home. There we can see the light, the layout and how you live. Then we put together layouts, colors and picks. We show you real samples, laid out in our studio in Charlotte Harbor.</p>
+        <p>Send the form or call (941) 477-1313. We will talk through your project. Then we set up your first consultation. It is free, a $250 value. It takes place in your home. There we can see the light, the layout and how you live. Then we put together layouts, colors and picks. We show you real samples, laid out in our studio in Punta Gorda.</p>
         <p>We work with home owners in <a href="/locations/punta-gorda">Punta Gorda</a>, <a href="/locations/port-charlotte">Port Charlotte</a>, Charlotte Harbor and <a href="/locations/north-port">North Port</a>. We work across Charlotte, Sarasota and Lee Counties too. Want to see the work first? Look at <a href="/portfolio">our work</a> or <a href="/team">meet Holly, Lori and Margaret</a>.</p>
         <h2>Frequently Asked Questions</h2>
         <div class="faq">
@@ -176,7 +176,7 @@ updatedAt: 2026-10-30
           </details>
           <details>
             <summary>Can I visit the studio?</summary>
-            <p>Yes, by appointment. Our studio is in Charlotte Harbor. It is just across the Peace River from downtown Punta Gorda. It is where we lay out your picks as real samples.</p>
+            <p>Yes, by appointment. Our studio is in Punta Gorda. It is just across the Peace River from downtown. It is where we lay out your picks as real samples.</p>
           </details>
           <details>
             <summary>Do you work outside Punta Gorda?</summary>
