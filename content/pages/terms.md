@@ -7,16 +7,16 @@ updatedAt: 2026-10-30
 ---
 
 <section class="page-hero legal-hero">
-    <div class="container">
-      <div>
+<div class="container">
+<div>
         <p class="breadcrumbs"><a href="/">Home</a> › Terms of Service</p>
-        <h1>Terms of Service</h1>
+<h1>Terms of Service</h1>
         <p class="lede">Last updated October 2026</p>
-      </div>
-    </div>
-  </section>
-  <section class="section band-white">
-    <div class="container legal-body" style="max-width:820px">
+</div>
+</div>
+</section>
+<section class="section band-white">
+<div class="container legal-body" style="max-width:820px">
 
 By using this website or contacting Interior Motives Design ("we," "us," or "our") you agree to these terms.
 
@@ -45,5 +45,5 @@ The content on this site is ours and is for your personal, non-commercial use. W
 
 Interior Motives Design, 4288 Pinnacle St, Punta Gorda, FL 33980, (941) 477-1313, Info@InteriorMotives1.com.
 
-    </div>
-  </section>
+</div>
+</section>

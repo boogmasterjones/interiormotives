@@ -7,16 +7,16 @@ updatedAt: 2026-10-30
 ---
 
 <section class="page-hero legal-hero">
-    <div class="container">
-      <div>
+<div class="container">
+<div>
         <p class="breadcrumbs"><a href="/">Home</a> › Privacy Policy</p>
-        <h1>Privacy Policy</h1>
+<h1>Privacy Policy</h1>
         <p class="lede">Last updated October 2026</p>
-      </div>
-    </div>
-  </section>
-  <section class="section band-white">
-    <div class="container legal-body" style="max-width:820px">
+</div>
+</div>
+</section>
+<section class="section band-white">
+<div class="container legal-body" style="max-width:820px">
 
 This Privacy Policy describes how Interior Motives Design ("we," "us," or "our") collects, uses and protects your personal information when you use our website, call us, text us or request a consultation.
 
@@ -46,5 +46,5 @@ You can ask us to correct or delete the details we hold about you, and you can o
 
 Interior Motives Design, 4288 Pinnacle St, Punta Gorda, FL 33980, (941) 477-1313, Info@InteriorMotives1.com.
 
-    </div>
-  </section>
+</div>
+</section>
