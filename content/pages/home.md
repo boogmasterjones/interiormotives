@@ -23,7 +23,7 @@ updatedAt: 2026-11-07
         </div>
         <ul class="hero-trust">
           <li>Free First Consultation</li>
-          <li>5-Star Rated on Google</li>
+          <li data-rv-five>5-Star Rated on Google</li>
           <li>500+ Projects</li>
           <li>Owner-Led Studio</li>
           <li>Design &amp; Remodel</li>
@@ -215,7 +215,7 @@ updatedAt: 2026-11-07
       <div class="section-head center">
         <p class="eyebrow">Google Reviews</p>
         <h2>What Our Clients Say</h2>
-        <p class="lede" style="margin-inline:auto;">5-star rated on Google. Word for word, from our Google listing.</p>
+        <p class="lede" style="margin-inline:auto;"><span data-rv-five>5-star rated on Google. </span><span data-rv="rating">5.0</span> stars from <span data-rv="count">7</span> Google reviews. Word for word, from our Google listing.</p>
       </div>
       <div class="grid grid-2 review-grid" tabindex="0" role="region" aria-label="Customer reviews">
         <figure class="review-card">
@@ -241,6 +241,38 @@ updatedAt: 2026-11-07
           <figcaption class="review-meta"><strong>Rosi B.</strong><span>Google review · October 2026</span></figcaption>
         </figure>
       </div>
+      <details class="rv-more" data-rv-more>
+        <summary class="btn">See more Google reviews</summary>
+        <div class="rv-extra" data-rv-extra>
+          <figure class="review-card">
+            <div class="review-stars" role="img" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg></div>
+            <blockquote>Very helpful, nice to work with</blockquote>
+            <figcaption class="review-meta"><strong>Margaret S.</strong><span>Google review · December 2026</span></figcaption>
+          </figure>
+          <figure class="review-card">
+            <div class="review-stars" role="img" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg></div>
+            <blockquote>I've worked with Lori B for a couple of years now. I value her insight and perspective even when I have a funky request, she's open to my quirks and makes them work. I appreciate the "eye" she brings and works well with me to make my vision come to life.</blockquote>
+            <figcaption class="review-meta"><strong>Sindy M.</strong><span>Google review · December 2026</span></figcaption>
+          </figure>
+          <figure class="review-card">
+            <div class="review-stars" role="img" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg></div>
+            <blockquote>Lori helped us pull our living room together with furnishings, fabrics, and motorized blinds. Her taste is timeless, and she has connections and input for anything that you need.</blockquote>
+            <figcaption class="review-meta"><strong>Karen O.</strong><span>Google review · November 2026</span></figcaption>
+          </figure>
+          <figure class="review-card">
+            <div class="review-stars" role="img" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg></div>
+            <blockquote>We had an absolutely wonderful experience working with Interior Motives Design! They did an outstanding job guiding us through every step of the design process, from selecting wall coverings, carpet, furniture, and lighting to choosing the perfect paint colors. Their knowledge, expertise, and attention to detail made the entire experience enjoyable and stress-free.<br><br>They were always helpful, informative, honest, and patient, taking the time to answer our questions and help us make decisions we felt confident about. Beyond their talent and professionalism, they are genuinely great people to work with.<br><br>We couldn’t be happier with our experience and truly appreciate all the time, effort, and care they put into helping us bring our vision to life. We highly recommend Interior Motives Design to anyone looking for a team that truly cares about their clients and the finished result!</blockquote>
+            <figcaption class="review-meta"><strong>Lisa K.</strong><span>Google review · November 2026</span></figcaption>
+          </figure>
+          <figure class="review-card">
+            <div class="review-stars" role="img" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg></div>
+            <blockquote>Lori recently upgraded our window coverings with Hunter Douglas motorized blinds.  They are great and reduce heat and UV rays. A big improvement to our home.<br><br>Lori is easy to work with and very knowledgeable.</blockquote>
+            <figcaption class="review-meta"><strong>Rick A.</strong><span>Google review · October 2026</span></figcaption>
+          </figure>
+          <p class="rv-all"><a class="btn btn-primary" href="https://g.page/r/CfIl01umbGmYEBM" target="_blank" rel="noopener"><span>Read all <span data-rv="count">7</span> reviews on Google</span></a></p>
+        </div>
+        <template data-rv-tpl><figure class="review-card"><div class="review-stars" role="img" aria-label="5 out of 5 stars" data-rv-stars><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg></div><blockquote data-rv-text></blockquote><figcaption class="review-meta"><strong data-rv-name></strong><span>Google review · <span data-rv-date></span></span></figcaption></figure></template>
+      </details>
       <p class="lede" style="text-align:center;margin-top:1.5rem;"><a class="text-link" href="https://g.page/r/CfIl01umbGmYEBM" target="_blank" rel="noopener">Read our reviews on Google</a> &middot; Worked with us? <a class="text-link" href="https://g.page/r/CfIl01umbGmYEBM/review" target="_blank" rel="noopener">Leave a Google review</a></p>
     </div>
   </section>

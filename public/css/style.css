@@ -1862,3 +1862,17 @@ body.home .site-header:focus-within { transform: translateY(0); }
 .sms-copy .sms-legal{margin:0 0 6px;padding:0;font:inherit;color:inherit;max-width:none}
 .sms-copy .sms-links{display:inline-flex;flex-wrap:wrap;align-items:center;column-gap:.45em;min-height:44px}
 .sms-copy .sms-more[open]+.sms-links{display:none}
+
+/* Reviews: closed "See more Google reviews" box under the cards (works without JS; /reviews-live.js adds newer ones inside) */
+.rv-more { margin-top: 1.75rem; text-align: center; }
+.rv-more > summary { list-style: none; cursor: pointer; }
+.rv-more > summary::-webkit-details-marker { display: none; }
+.rv-more > summary::marker { content: ''; }
+.rv-more > summary:focus-visible { outline: 2px solid var(--color-navy); outline-offset: 3px; }
+.rv-extra { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem; margin-top: 1.5rem; text-align: left; }
+.rv-extra blockquote { white-space: pre-line; }
+.rv-extra .rv-all { grid-column: 1 / -1; text-align: center; margin: 0.5rem 0 0; }
+@media (max-width: 640px) {
+  .rv-extra { grid-template-columns: 1fr; gap: 0.85rem; }
+  .rv-more > summary, .rv-extra .rv-all .btn { width: 100%; justify-content: center; }
+}

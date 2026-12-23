@@ -59,7 +59,7 @@ const locations = await getLocations();
     <Socials />
     <div class="footer-bottom">
       <p>© 2026 {name}. All rights reserved. <a href="/privacy">Privacy</a> · <a href="/terms">Terms</a></p>
-      <p>{googleMapsUrl ? <a href={googleMapsUrl} target="_blank" rel="noopener">5-star rated on Google</a> : '5-star rated on Google'} · Serving Sarasota, Charlotte &amp; Lee Counties, FL</p>
+      <p><span data-rv-five>{googleMapsUrl ? <a href={googleMapsUrl} target="_blank" rel="noopener">5-star rated on Google</a> : '5-star rated on Google'} · </span>Serving Sarasota, Charlotte &amp; Lee Counties, FL</p>
     </div>
   </div>
 </footer>
