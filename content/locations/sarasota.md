@@ -7,7 +7,14 @@ summary: "We work on historic bungalows near downtown. We work on condos that lo
 order: 7
 city: "Sarasota"
 region: "FL"
-updatedAt: 2026-10-30
+faqs:
+  - question: "Do you design homes in Sarasota?"
+    answer: "Yes. We design and remodel homes all over Sarasota. One team does the design and the remodel. We go from the first layout to the final install."
+  - question: "Is the first consultation free?"
+    answer: "Yes. The first consultation is free, a $250 value. Call (941) 477-1313 to set it up."
+  - question: "Where is your studio?"
+    answer: "Our studio is in Punta Gorda. Studio visits are by appointment. The first consultation happens in your home."
+updatedAt: 2026-12-29
 ---
 
 <section class="page-hero has-image">
@@ -68,6 +75,21 @@ updatedAt: 2026-10-30
   <section class="section band-white">
     <div class="container">
       <div class="prose" style="max-width:780px;margin-inline:auto;">
+        <h2>Questions About Interior Design in Sarasota</h2>
+        <div class="faq">
+          <details>
+            <summary>Do you design homes in Sarasota?</summary>
+            <p>Yes. We design and remodel homes all over Sarasota. One team does the design and the remodel. We go from the first layout to the final install.</p>
+          </details>
+          <details>
+            <summary>Is the first consultation free?</summary>
+            <p>Yes. The first consultation is free, a $250 value. Call (941) 477-1313 to set it up.</p>
+          </details>
+          <details>
+            <summary>Where is your studio?</summary>
+            <p>Our studio is in Punta Gorda. Studio visits are by appointment. The first consultation happens in your home.</p>
+          </details>
+        </div>
         <h2>Interior Designer Near You in Sarasota</h2>
         <p>Homes here cover a wide range. There are downtown condos that look out on the bay. There are historic bungalows and Siesta Key beach houses. The job changes with each one. Condos most often need furniture sized to the space. They need colors that make the most of the view. Older homes need an update that keeps their charm.</p>
         <p>Our studio is in Punta Gorda, south along US 41. We design and remodel homes across Sarasota County. We, Holly and Lori, lead every project. We have more than 20 years designing Southwest Florida homes. We have done 500+ projects. The first consultation is free, a $250 value.</p>

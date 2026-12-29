@@ -7,7 +7,14 @@ summary: "This is one of the fastest-growing cities in Southwest Florida. You ca
 order: 3
 city: "North Port"
 region: "FL"
-updatedAt: 2026-10-30
+faqs:
+  - question: "Do you design homes in North Port?"
+    answer: "Yes. We design and remodel homes all over North Port. One team does the design and the remodel. We go from the first layout to the final install."
+  - question: "Is the first consultation free?"
+    answer: "Yes. The first consultation is free, a $250 value. Call (941) 477-1313 to set it up."
+  - question: "Where is your studio?"
+    answer: "Our studio is in Punta Gorda. Studio visits are by appointment. The first consultation happens in your home."
+updatedAt: 2026-12-29
 ---
 
 <section class="page-hero has-image">
@@ -16,7 +23,7 @@ updatedAt: 2026-10-30
       <p class="breadcrumbs"><a href="/">Home</a> › <a href="/locations">Service Area</a> › North Port</p>
       <p class="eyebrow">Service Area</p>
       <h1>Interior Designer in North Port, FL</h1>
-      <p class="lede">This is one of the fastest-growing cities in Southwest Florida. You can see it in the homes. Most are newer. Design here fills a blank canvas. It does not update an old one.</p>
+      <p class="lede">We design and remodel homes in North Port. This is one of the fastest-growing cities in Southwest Florida. You can see it in the homes. Most are newer. Design here fills a blank canvas. It does not update an old one.</p>
       <div class="cta-pair">
         <a class="btn btn-primary" href="tel:+19414771313">Call (941) 477-1313</a>
         <a class="btn" href="/contact#consultation">Request a Consultation</a>
@@ -68,6 +75,21 @@ updatedAt: 2026-10-30
   <section class="section band-white">
     <div class="container">
       <div class="prose" style="max-width:780px;margin-inline:auto;">
+        <h2>Questions About Interior Design in North Port</h2>
+        <div class="faq">
+          <details>
+            <summary>Do you design homes in North Port?</summary>
+            <p>Yes. We design and remodel homes all over North Port. One team does the design and the remodel. We go from the first layout to the final install.</p>
+          </details>
+          <details>
+            <summary>Is the first consultation free?</summary>
+            <p>Yes. The first consultation is free, a $250 value. Call (941) 477-1313 to set it up.</p>
+          </details>
+          <details>
+            <summary>Where is your studio?</summary>
+            <p>Our studio is in Punta Gorda. Studio visits are by appointment. The first consultation happens in your home.</p>
+          </details>
+        </div>
         <h2>Interior Designer Near You in North Port</h2>
         <p>Most homes here are newer. So the design work is less about undoing old choices. It is more about making a new house feel like yours. That means warm colors and furniture sized to open rooms. It means window treatments for big sliders. For homes still being built, it means picks made with the builder.</p>
         <p>Our studio is in Punta Gorda, a short drive down US 41. We, Holly and Lori, lead every project. We have more than 20 years designing Southwest Florida homes. We have done 500+ projects. The first consultation is free, a $250 value.</p>

@@ -7,7 +7,14 @@ summary: "This town was fully planned in the 1920s. It was built in the style of
 order: 6
 city: "Venice"
 region: "FL"
-updatedAt: 2026-10-30
+faqs:
+  - question: "Do you design homes in Venice?"
+    answer: "Yes. We design and remodel homes all over Venice. One team does the design and the remodel. We go from the first layout to the final install."
+  - question: "Is the first consultation free?"
+    answer: "Yes. The first consultation is free, a $250 value. Call (941) 477-1313 to set it up."
+  - question: "Can you help if I live here only part of the year?"
+    answer: "Yes. We order the furniture. We receive it, bring it in and set it in place for you."
+updatedAt: 2026-12-29
 ---
 
 <section class="page-hero has-image">
@@ -16,7 +23,7 @@ updatedAt: 2026-10-30
       <p class="breadcrumbs"><a href="/">Home</a> › <a href="/locations">Service Area</a> › Venice</p>
       <p class="eyebrow">Service Area</p>
       <h1>Interior Designer in Venice &amp; Nokomis, FL</h1>
-      <p class="lede">This town was fully planned in the 1920s. It was built in the style of old northern Italy. Its historic homes still have that style today. We design with it, not against it.</p>
+      <p class="lede">We design and remodel homes in Venice and Nokomis. This town was fully planned in the 1920s. It was built in the style of old northern Italy. Its historic homes still have that style today. We design with it, not against it.</p>
       <div class="cta-pair">
         <a class="btn btn-primary" href="tel:+19414771313">Call (941) 477-1313</a>
         <a class="btn" href="/contact#consultation">Request a Consultation</a>
@@ -71,6 +78,21 @@ updatedAt: 2026-10-30
         <h2>The Island, Newer Venice &amp; Nokomis</h2>
         <p>John Nolen planned this town in the 1920s. The island still has that style from the Mediterranean and northern Italy. Work on the island most often means we design with the building. It has plaster, arches and tile. They deserve furniture and colors that respect them. East of the island, newer areas lean modern and coastal. They have open plans and lanais. Those need a different approach.</p>
         <p>Just to the north is Nokomis. It has quiet, settled areas along Dona and Roberts Bays. Out on Casey Key, it has some of the most striking homes on the water. Some homes are ranches from the mid-1900s, ready for an update. Others are newer builds with walls of glass facing the water. So the job changes from house to house. In one, we open up a closed floor plan. In the next, we pick finishes and furniture that don't fight the view.</p>
+        <h2>Questions About Interior Design in Venice</h2>
+        <div class="faq">
+          <details>
+            <summary>Do you design homes in Venice?</summary>
+            <p>Yes. We design and remodel homes all over Venice. One team does the design and the remodel. We go from the first layout to the final install.</p>
+          </details>
+          <details>
+            <summary>Is the first consultation free?</summary>
+            <p>Yes. The first consultation is free, a $250 value. Call (941) 477-1313 to set it up.</p>
+          </details>
+          <details>
+            <summary>Can you help if I live here only part of the year?</summary>
+            <p>Yes. We order the furniture. We receive it, bring it in and set it in place for you.</p>
+          </details>
+        </div>
         <h2>An Interior Design Studio for Venice &amp; Nokomis Homes</h2>
         <p>Our design studio is in Punta Gorda. It is south of Venice along US 41. We design and remodel homes across Sarasota County. We, Holly and Lori, lead every project. We have more than 20 years designing Southwest Florida homes. We have done 500+ projects.</p>
         <p>The first consultation is free, a $250 value. It takes place in your home. You see your picks as real samples, laid out in our studio. We order the furniture. We receive it, bring it in and set it in place. That matters for the many owners here who stay just for the season.</p>

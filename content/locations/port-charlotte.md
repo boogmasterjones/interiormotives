@@ -23,7 +23,7 @@ updatedAt: 2026-10-30
       <p class="breadcrumbs"><a href="/">Home</a> › <a href="/locations">Service Area</a> › Port Charlotte</p>
       <p class="eyebrow">Service Area</p>
       <h1>Interior Designer in Port Charlotte, FL</h1>
-      <p class="lede">This town was laid out in the 1950s around a long chain of canals. Many homes are classic Florida ranch homes on the water. We design for that layout and that way of life.</p>
+      <p class="lede">We design and remodel homes in Port Charlotte. This town was laid out in the 1950s around a long chain of canals. Many homes are classic Florida ranch homes on the water. We design for that layout and that way of life.</p>
       <div class="cta-pair">
         <a class="btn btn-primary" href="tel:+19414771313">Call (941) 477-1313</a>
         <a class="btn" href="/contact#consultation">Request a Consultation</a>

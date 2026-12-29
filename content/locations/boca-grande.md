@@ -7,7 +7,14 @@ summary: "Classic island homes deserve a light touch. We design and remodel Boca
 order: 5
 city: "Boca Grande"
 region: "FL"
-updatedAt: 2026-10-30
+faqs:
+  - question: "Do you design homes in Boca Grande?"
+    answer: "Yes. We design and remodel homes all over Boca Grande. One team does the design and the remodel. We go from the first layout to the final install."
+  - question: "Is the first consultation free?"
+    answer: "Yes. The first consultation is free, a $250 value. Call (941) 477-1313 to set it up."
+  - question: "Can you help if I live here only part of the year?"
+    answer: "Yes. We order the furniture. We receive it, bring it in and set it in place for you."
+updatedAt: 2026-12-29
 ---
 
 <section class="page-hero has-image">
@@ -68,6 +75,21 @@ updatedAt: 2026-10-30
   <section class="section band-white">
     <div class="container">
       <div class="prose" style="max-width:780px;margin-inline:auto;">
+        <h2>Questions About Interior Design in Boca Grande</h2>
+        <div class="faq">
+          <details>
+            <summary>Do you design homes in Boca Grande?</summary>
+            <p>Yes. We design and remodel homes all over Boca Grande. One team does the design and the remodel. We go from the first layout to the final install.</p>
+          </details>
+          <details>
+            <summary>Is the first consultation free?</summary>
+            <p>Yes. The first consultation is free, a $250 value. Call (941) 477-1313 to set it up.</p>
+          </details>
+          <details>
+            <summary>Can you help if I live here only part of the year?</summary>
+            <p>Yes. We order the furniture. We receive it, bring it in and set it in place for you.</p>
+          </details>
+        </div>
         <h2>Interior Designer Near You in Boca Grande</h2>
         <p>Homes on Gasparilla Island call for a light touch. Rooms should feel collected and relaxed. Fabrics and finishes should handle salt air. Furniture should look right in a classic island house. Most homes here are used just for the season. So the practical side matters as much as the look. We plan deliveries around the causeway and the season. And the house is ready when the owners arrive.</p>
         <p>We order the furniture. We receive it, bring it in and set it in place. We, Holly and Lori, lead every project. We have more than 20 years designing Southwest Florida homes. We have done 500+ projects. The first consultation is free, a $250 value.</p>

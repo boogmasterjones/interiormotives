@@ -23,7 +23,7 @@ updatedAt: 2026-10-30
       <p class="breadcrumbs"><a href="/">Home</a> › <a href="/locations">Service Area</a> › Punta Gorda</p>
       <p class="eyebrow">Service Area</p>
       <h1>Interior Designer in Punta Gorda, FL</h1>
-      <p class="lede">Our home city has a walkable, historic downtown on Charlotte Harbor. It also has newer homes on the water. Each needs its own kind of design. We are at home with both.</p>
+      <p class="lede">We design and remodel homes in Punta Gorda. Our home city has a walkable, historic downtown on Charlotte Harbor. It also has newer homes on the water. Each needs its own kind of design. We are at home with both.</p>
       <div class="cta-pair">
         <a class="btn btn-primary" href="tel:+19414771313">Call (941) 477-1313</a>
         <a class="btn" href="/contact#consultation">Request a Consultation</a>

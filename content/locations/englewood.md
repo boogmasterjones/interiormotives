@@ -7,7 +7,14 @@ summary: "We work on Manasota Key beach homes. We work on canal-front houses on 
 order: 4
 city: "Englewood"
 region: "FL"
-updatedAt: 2026-10-30
+faqs:
+  - question: "Do you design homes in Englewood?"
+    answer: "Yes. We design and remodel homes all over Englewood. One team does the design and the remodel. We go from the first layout to the final install."
+  - question: "Is the first consultation free?"
+    answer: "Yes. The first consultation is free, a $250 value. Call (941) 477-1313 to set it up."
+  - question: "Can you help if I live here only part of the year?"
+    answer: "Yes. We order the furniture. We receive it, bring it in and set it in place for you."
+updatedAt: 2026-12-29
 ---
 
 <section class="page-hero has-image">
@@ -68,6 +75,21 @@ updatedAt: 2026-10-30
   <section class="section band-white">
     <div class="container">
       <div class="prose" style="max-width:780px;margin-inline:auto;">
+        <h2>Questions About Interior Design in Englewood</h2>
+        <div class="faq">
+          <details>
+            <summary>Do you design homes in Englewood?</summary>
+            <p>Yes. We design and remodel homes all over Englewood. One team does the design and the remodel. We go from the first layout to the final install.</p>
+          </details>
+          <details>
+            <summary>Is the first consultation free?</summary>
+            <p>Yes. The first consultation is free, a $250 value. Call (941) 477-1313 to set it up.</p>
+          </details>
+          <details>
+            <summary>Can you help if I live here only part of the year?</summary>
+            <p>Yes. We order the furniture. We receive it, bring it in and set it in place for you.</p>
+          </details>
+        </div>
         <h2>Interior Designer Near You in Englewood</h2>
         <p>Homes here split between the beach and the bay. Manasota Key houses need furniture and fabrics built for sand and salt air. There are canal-front homes on Lemon Bay. Older cottages here do best with a careful update, not a gut job. Many are homes used just for the season. So we often furnish and finish a house before its owners arrive. We order the furniture. We receive it, bring it in and set it in place.</p>
         <p>Our studio is in Punta Gorda, close by in Charlotte County. We, Holly and Lori, lead every project. We have more than 20 years designing Southwest Florida homes. We have done 500+ projects. The first consultation is free, a $250 value.</p>
